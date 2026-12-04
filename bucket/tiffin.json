@@ -1,0 +1,47 @@
+{
+    "version": "0.3.6",
+    "description": "All-in-one local development environment. Install runtimes, services and tools per project, and serve your sites at https://<name>.test.",
+    "homepage": "https://github.com/helloashif/tiffin",
+    "license": "MIT",
+    "notes": [
+        "Run 'tiffin path install' so new terminals find the tools Tiffin installs,",
+        "then 'tiffin elevate' for HTTPS and .test names (one administrator prompt)."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/helloashif/tiffin/releases/download/v0.3.6/tiffin_0.3.6_windows_amd64.zip",
+            "hash": "cd8b6bc7e33815433f82983028bd5574371eae6d7bb3bfd52746f193abb36452"
+        },
+        "arm64": {
+            "url": "https://github.com/helloashif/tiffin/releases/download/v0.3.6/tiffin_0.3.6_windows_arm64.zip",
+            "hash": "539bcf41db6ca9ea0017837136c429e59921e9b1bd26aa74d5f674b9c667bdb0"
+        }
+    },
+    "bin": "tiffin.exe",
+    "shortcuts": [
+        [
+            "tiffin-gui.exe",
+            "Tiffin"
+        ]
+    ],
+    "pre_uninstall": [
+        "if (Test-Path \"$dir\\tiffin-gui.exe\") { & \"$dir\\tiffin-gui.exe\" --quit }",
+        "if (Test-Path \"$dir\\tiffin.exe\") { & \"$dir\\tiffin.exe\" stop | Out-Null }"
+    ],
+    "checkver": {
+        "github": "https://github.com/helloashif/tiffin"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/helloashif/tiffin/releases/download/v$version/tiffin_$version_windows_amd64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/helloashif/tiffin/releases/download/v$version/tiffin_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}
