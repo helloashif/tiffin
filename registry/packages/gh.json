@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "name": "gh",
+  "type": "tool",
+  "description": "GitHub CLI: pull requests, issues, releases and Actions from the terminal",
+  "homepage": "https://cli.github.com",
+  "bins": [
+    {
+      "name": "gh",
+      "path": "bin/gh"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.106.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_macOS_amd64.zip",
+          "sha256": "58e9120d5a62718d5e9f467478e58177fe27a5764c421181742bcd10d961a5ba",
+          "format": "zip",
+          "strip": 1,
+          "size": 15877883
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_macOS_arm64.zip",
+          "sha256": "629e8b6ea3d0e915091e65ef6477515c839885eba7c188383dc8773702c746d1",
+          "format": "zip",
+          "strip": 1,
+          "size": 14264707
+        },
+        "linux-amd64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_amd64.tar.gz",
+          "sha256": "1bbab1a7006c882dcfb729ea48dd592958b0a681b38da26692018f941955266d",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 15191210
+        },
+        "linux-arm64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_linux_arm64.tar.gz",
+          "sha256": "b661012cb007e5bb27ddc95946c1a4280d266f93af0c99cae7623b7480b72024",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 13813233
+        },
+        "windows-amd64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_windows_amd64.zip",
+          "sha256": "13a7ffb0aee8d0a172a6749916dd6d7b6b5013d4c3b08ef0533c6be769f61425",
+          "format": "zip",
+          "size": 15357413,
+          "bins": [
+            {
+              "name": "gh",
+              "path": "bin/gh.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.106.1/gh_2.106.1_windows_arm64.zip",
+          "sha256": "b52787c41fe94a0b38b33c703e24214fc74b05181f9f64d3c628e720e6867396",
+          "format": "zip",
+          "size": 13782729,
+          "bins": [
+            {
+              "name": "gh",
+              "path": "bin/gh.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2.106.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_macOS_amd64.zip",
+          "sha256": "f43a04a5ffe0717e2e39d7591cbc50db24c6c38d09d0ea4998be27cd197758e3",
+          "format": "zip",
+          "strip": 1,
+          "size": 15785124
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_macOS_arm64.zip",
+          "sha256": "22b2b723dfbc69b6022b1b08604ff51c0db5aa8b6774b4ced1a47b8413a995d6",
+          "format": "zip",
+          "strip": 1,
+          "size": 14183624
+        },
+        "linux-amd64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_linux_amd64.tar.gz",
+          "sha256": "a476449fa9625413c54a3734eded62e9e480e49f421ff08e7f3b3879c059a033",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 15101741
+        },
+        "linux-arm64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_linux_arm64.tar.gz",
+          "sha256": "5e8a0c51e1a8345f36bd0b8bb88604b6a5388df16f3ab3e3b9b6d794fa223a67",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 13734973
+        },
+        "windows-amd64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_windows_amd64.zip",
+          "sha256": "d406f442ca0baa3d3e9c695e9cded1aa48e67dad3294b8947e5ab84f980b4844",
+          "format": "zip",
+          "size": 15265298,
+          "bins": [
+            {
+              "name": "gh",
+              "path": "bin/gh.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_windows_arm64.zip",
+          "sha256": "6099b15d88eb96b7955050e84bd002432f9572857402d7f342c87cfaeaa83082",
+          "format": "zip",
+          "size": 13700098,
+          "bins": [
+            {
+              "name": "gh",
+              "path": "bin/gh.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2.105.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_macOS_amd64.zip",
+          "sha256": "23602cbccbbdc6285a8520745b714cb927ce2ca621779373c2a20cd8e33fda66",
+          "format": "zip",
+          "strip": 1,
+          "size": 15734736
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_macOS_arm64.zip",
+          "sha256": "2a5d03103ae444927383b93d9ffd65579a26e2eb900ce1cf11f55258d5319ded",
+          "format": "zip",
+          "strip": 1,
+          "size": 14135394
+        },
+        "linux-amd64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_linux_amd64.tar.gz",
+          "sha256": "79e7ab5db738c48777b696e374f8b428f0647debfb424f44d2f426370407fe2f",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 15050573
+        },
+        "linux-arm64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_linux_arm64.tar.gz",
+          "sha256": "b1278c75107423d818f1937fd92cafc9e5e9b606631568f68d7fb816f5885a02",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 13684308
+        },
+        "windows-amd64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_windows_amd64.zip",
+          "sha256": "8813a72c899900afaa10e3fec8fbc64b908c89dbfe837e95ed2fa500fc140627",
+          "format": "zip",
+          "size": 15212614,
+          "bins": [
+            {
+              "name": "gh",
+              "path": "bin/gh.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/cli/cli/releases/download/v2.105.0/gh_2.105.0_windows_arm64.zip",
+          "sha256": "5282a09c7757210c6e2dfb11a56b11e14e646df9b3b6a49f155465f5f881c3b7",
+          "format": "zip",
+          "size": 13650151,
+          "bins": [
+            {
+              "name": "gh",
+              "path": "bin/gh.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

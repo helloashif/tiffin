@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "name": "laravel-cli",
+  "type": "tool",
+  "description": "The Laravel CLI: laravel new, laravel dev",
+  "homepage": "https://laravel.com",
+  "bins": [
+    {
+      "name": "laravel",
+      "path": "laravel"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.5.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.5.1/laravel-cli-x86_64-apple-darwin.tar.xz",
+          "sha256": "11a71ddffd3d65ca3a2ae4ac4f605534ad29a00e8bd321a4f504b2ebe2bcec7e",
+          "format": "tar.xz",
+          "strip": 1,
+          "size": 699288
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.5.1/laravel-cli-aarch64-apple-darwin.tar.xz",
+          "sha256": "ad5008e36b805424642f49965c1f38f38dc879469ae73b1b6772b8311915a46a",
+          "format": "tar.xz",
+          "strip": 1,
+          "size": 606412
+        },
+        "linux-amd64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.5.1/laravel-cli-x86_64-unknown-linux-gnu.tar.xz",
+          "sha256": "9fadac74a7afda50156612535a4e40c4bd29a3d6023dba0985ba88c2f6c28350",
+          "format": "tar.xz",
+          "strip": 1,
+          "size": 717376
+        },
+        "linux-arm64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.5.1/laravel-cli-aarch64-unknown-linux-gnu.tar.xz",
+          "sha256": "a5444b9d590ff6b3102a505e89ef91ccf10501f14cc35857783e92b2d045c104",
+          "format": "tar.xz",
+          "strip": 1,
+          "size": 620120
+        },
+        "windows-amd64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.5.1/laravel-cli-x86_64-pc-windows-msvc.zip",
+          "sha256": "7d743d2c7b2ef23e155e48a532ef7fe06501b410458b5f15dba3732562940d29",
+          "format": "zip",
+          "size": 995874,
+          "bins": [
+            {
+              "name": "laravel",
+              "path": "laravel.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.5.1/laravel-cli-aarch64-pc-windows-msvc.zip",
+          "sha256": "dcc104582a72435afe9f3e4ed6915d73896d268eb8e45d890967b49c71f30096",
+          "format": "zip",
+          "size": 910700,
+          "bins": [
+            {
+              "name": "laravel",
+              "path": "laravel.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "0.5.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.5.0/laravel-cli-x86_64-apple-darwin.tar.xz",
+          "sha256": "af68f5ff862d6002d33711efa9c562d0df52bb8b652c437bc464ee40c1d6a335",
+          "format": "tar.xz",
+          "strip": 1,
+          "size": 699636
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.5.0/laravel-cli-aarch64-apple-darwin.tar.xz",
+          "sha256": "6fbed363b11922a95e6d69bd61896bd3cea7cebd39b4d5cae8b2194f2bdd96b5",
+          "format": "tar.xz",
+          "strip": 1,
+          "size": 606300
+        },
+        "linux-amd64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.5.0/laravel-cli-x86_64-unknown-linux-gnu.tar.xz",
+          "sha256": "e0b568b50fafce229921bf5cbe855c5fd45ca91a9a55eb96d1b1f0d1d3c9193d",
+          "format": "tar.xz",
+          "strip": 1,
+          "size": 718048
+        },
+        "linux-arm64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.5.0/laravel-cli-aarch64-unknown-linux-gnu.tar.xz",
+          "sha256": "d9ae1381875cb9632ac0f67ca5fb1a79aa3c39d57325486df0c9dc786fbec09f",
+          "format": "tar.xz",
+          "strip": 1,
+          "size": 620188
+        },
+        "windows-amd64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.5.0/laravel-cli-x86_64-pc-windows-msvc.zip",
+          "sha256": "8b0096fc8776b18f96f55bb28746e189623d470f4b8f176de991acd1d3242a51",
+          "format": "zip",
+          "size": 995575,
+          "bins": [
+            {
+              "name": "laravel",
+              "path": "laravel.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.5.0/laravel-cli-aarch64-pc-windows-msvc.zip",
+          "sha256": "5158c1be14513ca411a2361502231f7020dbabcf9b0e12f8f56126429a2527b1",
+          "format": "zip",
+          "size": 910431,
+          "bins": [
+            {
+              "name": "laravel",
+              "path": "laravel.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "0.4.2",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.4.2/laravel-cli-x86_64-apple-darwin.tar.xz",
+          "sha256": "d4a75e2ab185024fba12a885748b6d5cfbd26d3d931d07ffb07db0f027407950",
+          "format": "tar.xz",
+          "strip": 1,
+          "size": 681972
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.4.2/laravel-cli-aarch64-apple-darwin.tar.xz",
+          "sha256": "fd7c7d808a7488ffc0ceb99ced10922932f65d28e8c218f3bc282631ba64adaa",
+          "format": "tar.xz",
+          "strip": 1,
+          "size": 595756
+        },
+        "linux-amd64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.4.2/laravel-cli-x86_64-unknown-linux-gnu.tar.xz",
+          "sha256": "e5dac5e7c4713ad9919c8b9d37863b46b4fe1362f3fc61e1eab8302956870bdc",
+          "format": "tar.xz",
+          "strip": 1,
+          "size": 700316
+        },
+        "linux-arm64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.4.2/laravel-cli-aarch64-unknown-linux-gnu.tar.xz",
+          "sha256": "309dabe1930ba69009b2f87b79909376396c056c12028dae80cb9072130f87d1",
+          "format": "tar.xz",
+          "strip": 1,
+          "size": 605912
+        },
+        "windows-amd64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.4.2/laravel-cli-x86_64-pc-windows-msvc.zip",
+          "sha256": "53adcd08cd260d2dac01c3692b9661a3624ba76ab514e355fbf4c5767642d685",
+          "format": "zip",
+          "size": 971232,
+          "bins": [
+            {
+              "name": "laravel",
+              "path": "laravel.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/laravel/cli-releases/releases/download/v0.4.2/laravel-cli-aarch64-pc-windows-msvc.zip",
+          "sha256": "d8d6dfd4e361eee7ebce404cb9929e7e895383312fc674240a6f55a69cf2b53d",
+          "format": "zip",
+          "size": 889127,
+          "bins": [
+            {
+              "name": "laravel",
+              "path": "laravel.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

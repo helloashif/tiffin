@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "name": "k6",
+  "type": "tool",
+  "description": "Grafana k6, the load testing tool scripted in JavaScript",
+  "homepage": "https://k6.io",
+  "bins": [
+    {
+      "name": "k6",
+      "path": "k6"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.4.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.4.0/k6-v2.4.0-macos-amd64.zip",
+          "sha256": "e4ab42bf4546fb13d54008dee1d018a37ff74f74536da27496c12cc1dfedfd59",
+          "format": "zip",
+          "strip": 1,
+          "size": 32431447
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.4.0/k6-v2.4.0-macos-arm64.zip",
+          "sha256": "5715745adf4e5ebc92965b26b7785e54e685a370466448cb587b383330a24f20",
+          "format": "zip",
+          "strip": 1,
+          "size": 30571659
+        },
+        "linux-amd64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.4.0/k6-v2.4.0-linux-amd64.tar.gz",
+          "sha256": "5a5ecf23529ccf93135bc7e5b0c1cd5126ecf5f2672e22eed1556a0ab74abb87",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 31274392
+        },
+        "linux-arm64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.4.0/k6-v2.4.0-linux-arm64.tar.gz",
+          "sha256": "7bb415f59d81ad649a86f6da6b3e1bd2e4e64e84909deef13e9bca70608abccb",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 28735796
+        },
+        "windows-amd64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.4.0/k6-v2.4.0-windows-amd64.zip",
+          "sha256": "aaa90b3afc336faf90172c7addf45c4f41305f6f188e3d564f79466e80ac68e3",
+          "format": "zip",
+          "strip": 1,
+          "size": 32143920,
+          "bins": [
+            {
+              "name": "k6",
+              "path": "k6.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2.3.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.3.0/k6-v2.3.0-macos-amd64.zip",
+          "sha256": "c83bb16f54f0676afa4ea235fd757f3892d307dbd1bd201450de83af31986654",
+          "format": "zip",
+          "strip": 1,
+          "size": 31964413
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.3.0/k6-v2.3.0-macos-arm64.zip",
+          "sha256": "b2417a3038edc5fe81dc178a889237724b595c5c9cfed875822008e46e862c7d",
+          "format": "zip",
+          "strip": 1,
+          "size": 30130878
+        },
+        "linux-amd64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.3.0/k6-v2.3.0-linux-amd64.tar.gz",
+          "sha256": "39c3117b6af817592dcd0ce4242105c0a7af10948c2a425306f0be8f7a8a8ab1",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 30847764
+        },
+        "linux-arm64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.3.0/k6-v2.3.0-linux-arm64.tar.gz",
+          "sha256": "5ca3433e8201da72a284aaa241a1bb5fb47f4abb4e384d39410ddd8062f49b90",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 28342768
+        },
+        "windows-amd64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.3.0/k6-v2.3.0-windows-amd64.zip",
+          "sha256": "112276d495e5741c968e2bc09ea6196099c1275bd6db9ee0875d173c7148ce43",
+          "format": "zip",
+          "strip": 1,
+          "size": 31706650,
+          "bins": [
+            {
+              "name": "k6",
+              "path": "k6.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2.2.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.2.0/k6-v2.2.0-macos-amd64.zip",
+          "sha256": "45a08590511c8a6a9c6331645e60c41624924e848e29472e87c60ac956d50372",
+          "format": "zip",
+          "strip": 1,
+          "size": 31608955
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.2.0/k6-v2.2.0-macos-arm64.zip",
+          "sha256": "37a028506bf13578de66c906296803775df28cc2504b1a8c5d786b2803e757c7",
+          "format": "zip",
+          "strip": 1,
+          "size": 29805329
+        },
+        "linux-amd64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.2.0/k6-v2.2.0-linux-amd64.tar.gz",
+          "sha256": "b5a8003c86f35f5cd5ceef1490312c48e587696c94d998cefc6d7b3b4cb1597d",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 30511782
+        },
+        "linux-arm64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.2.0/k6-v2.2.0-linux-arm64.tar.gz",
+          "sha256": "4ecd64cadcc792402d16293836115480419c4447c032858f564852d98f1bf54c",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 28033976
+        },
+        "windows-amd64": {
+          "url": "https://github.com/grafana/k6/releases/download/v2.2.0/k6-v2.2.0-windows-amd64.zip",
+          "sha256": "ceb2b1e1cf9dbe1303c6c33ec83ffda86dda5c610b4def92064d3c7ebae8d9f4",
+          "format": "zip",
+          "strip": 1,
+          "size": 31362450,
+          "bins": [
+            {
+              "name": "k6",
+              "path": "k6.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "name": "opentofu",
+  "type": "tool",
+  "description": "OpenTofu, the open-source infrastructure as code tool (tofu)",
+  "homepage": "https://opentofu.org",
+  "bins": [
+    {
+      "name": "tofu",
+      "path": "tofu"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.13.11",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_amd64.tar.gz",
+          "sha256": "d0710fc9792e7a5ff5b4d5e04a60c509c0bcb36cb85dbcb7c762e63a8c64597b",
+          "format": "tar.gz",
+          "size": 35954488
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_arm64.tar.gz",
+          "sha256": "c8ee182ccaef2385133724d5267143aa209908f959abfa90be327348f21d9c4e",
+          "format": "tar.gz",
+          "size": 32955654
+        },
+        "linux-amd64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_amd64.tar.gz",
+          "sha256": "a1a6709a90d0e83a8ad8108df9a1aeec7e9d33127670e5a4ccbe244125a79e44",
+          "format": "tar.gz",
+          "size": 35124664
+        },
+        "linux-arm64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm64.tar.gz",
+          "sha256": "f161e2190a1b1c743748bc73acb2a0d9f139e01334d10fbf5213ced0cf7484aa",
+          "format": "tar.gz",
+          "size": 31325495
+        },
+        "windows-amd64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_amd64.zip",
+          "sha256": "69c12bbd6b32a1f65bf7450a81085beae105ba40a06fc9d71f3009eac91182f0",
+          "format": "zip",
+          "size": 35978500,
+          "bins": [
+            {
+              "name": "tofu",
+              "path": "tofu.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_windows_arm64.zip",
+          "sha256": "33e9dababe43f41d4a497e8a6c463a60776a3285fb7d99a4daa3b0a5ba2b36e0",
+          "format": "zip",
+          "size": 31545027,
+          "bins": [
+            {
+              "name": "tofu",
+              "path": "tofu.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.13.10",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_darwin_amd64.tar.gz",
+          "sha256": "996b3a4ea0c531e4bfc6cf7d4a819417ac119b88646dbf2a855ca8e2518b575f",
+          "format": "tar.gz",
+          "size": 35950400
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_darwin_arm64.tar.gz",
+          "sha256": "72d39c8492f04bb0fb1642615ad29fdfe35e6a344bd2ad425c5bc8559e7e2b61",
+          "format": "tar.gz",
+          "size": 32964510
+        },
+        "linux-amd64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_linux_amd64.tar.gz",
+          "sha256": "f606b6117ee03177374806d56d580bde7b512aff69f86d2b9f3148dced4ca375",
+          "format": "tar.gz",
+          "size": 35123217
+        },
+        "linux-arm64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_linux_arm64.tar.gz",
+          "sha256": "9dcdabf93c5209feaa35a7bb6d41f4d71b0880c4c4dfaf275d612f5b6facc28a",
+          "format": "tar.gz",
+          "size": 31317944
+        },
+        "windows-amd64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_windows_amd64.zip",
+          "sha256": "643cbcb8d699a5aaf47da12ce8f9f715362f2fd84f10a407a32d44fbe2fe8e09",
+          "format": "zip",
+          "size": 35976335,
+          "bins": [
+            {
+              "name": "tofu",
+              "path": "tofu.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.10/tofu_1.13.10_windows_arm64.zip",
+          "sha256": "5c7279641fbe5099a000fc6815b295477775dd402997c5937b98d6ef4724cd1c",
+          "format": "zip",
+          "size": 31539011,
+          "bins": [
+            {
+              "name": "tofu",
+              "path": "tofu.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.13.9",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.9/tofu_1.13.9_darwin_amd64.tar.gz",
+          "sha256": "347e2e5a2cfe2f368829572d308b2e7c1e0486b20a1779090ff06360f7551e4f",
+          "format": "tar.gz",
+          "size": 35951207
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.9/tofu_1.13.9_darwin_arm64.tar.gz",
+          "sha256": "496f4c3064b5c3bff79174b3dae4faaf65a66774eb8e2bf074f895412c5f124f",
+          "format": "tar.gz",
+          "size": 32951827
+        },
+        "linux-amd64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.9/tofu_1.13.9_linux_amd64.tar.gz",
+          "sha256": "b34b327cc1ef07178207b6f2cd1f5276537d3e5b7be316500f6dac50d4c0a857",
+          "format": "tar.gz",
+          "size": 35124830
+        },
+        "linux-arm64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.9/tofu_1.13.9_linux_arm64.tar.gz",
+          "sha256": "5dc196dde75b667e4806d358310ec96742774cd0993c54c1237efee5644b69b8",
+          "format": "tar.gz",
+          "size": 31324329
+        },
+        "windows-amd64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.9/tofu_1.13.9_windows_amd64.zip",
+          "sha256": "b23a811741911baa829aa7d3d3718626c549e8934546822b0e9b99b9fba75e4e",
+          "format": "zip",
+          "size": 35982228,
+          "bins": [
+            {
+              "name": "tofu",
+              "path": "tofu.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/opentofu/opentofu/releases/download/v1.13.9/tofu_1.13.9_windows_arm64.zip",
+          "sha256": "e5ff898e17c455fc099a46f02e3f5002d13efeb6d8e72449f7446f2a81ac9e04",
+          "format": "zip",
+          "size": 31540086,
+          "bins": [
+            {
+              "name": "tofu",
+              "path": "tofu.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "name": "ast-grep",
+  "type": "tool",
+  "description": "ast-grep, structural search, lint and rewrite for code",
+  "homepage": "https://ast-grep.github.io",
+  "bins": [
+    {
+      "name": "ast-grep",
+      "path": "ast-grep"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.51.3",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-x86_64-apple-darwin.zip",
+          "sha256": "af04ed50179e51316a0139b8bb39502a3841d6c8e9fd9a4bac40987a8c7c3acd",
+          "format": "zip",
+          "size": 8867849
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-aarch64-apple-darwin.zip",
+          "sha256": "7954eab1e2803d1485f263377be7f359db6d3915312b5d773cd575eb009330b1",
+          "format": "zip",
+          "size": 8795569
+        },
+        "linux-amd64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-x86_64-unknown-linux-musl.zip",
+          "sha256": "eb8eb81d91cc7a90284068bc69ed0c2427174ba6d3ac60139cf4018d7641e6c6",
+          "format": "zip",
+          "size": 9070849
+        },
+        "linux-arm64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-aarch64-unknown-linux-musl.zip",
+          "sha256": "9398d5c057aa9638a67f9fbe75ebe2c68ebce7bce90e65db288e9b11ba6a7b59",
+          "format": "zip",
+          "size": 8728741
+        },
+        "windows-amd64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-x86_64-pc-windows-msvc.zip",
+          "sha256": "1f27ff60ee033bdfe5d7ea781a869e410b2d882d6c84a6afea8280fc4bbf0716",
+          "format": "zip",
+          "size": 16612321,
+          "bins": [
+            {
+              "name": "ast-grep",
+              "path": "ast-grep.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.3/app-aarch64-pc-windows-msvc.zip",
+          "sha256": "6a0f389cd8bbf15ff29231fedf728c08e1be414ffc88389d03732415c4110c5e",
+          "format": "zip",
+          "size": 15880556,
+          "bins": [
+            {
+              "name": "ast-grep",
+              "path": "ast-grep.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "0.51.2",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.2/app-x86_64-apple-darwin.zip",
+          "sha256": "ef347c331d97cb6a043809091bd96bdd64de6a8354f01da66764496885230591",
+          "format": "zip",
+          "size": 8819175
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.2/app-aarch64-apple-darwin.zip",
+          "sha256": "ea4f4082d25e5f8e0450add6fd488dd008a373c90483cc2031759c8431f1dcfb",
+          "format": "zip",
+          "size": 8745593
+        },
+        "linux-amd64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.2/app-x86_64-unknown-linux-musl.zip",
+          "sha256": "7263b2f3dbfa4a4ae4512932ffa75ccd86451db17646bd1640a4b21e4b3558d8",
+          "format": "zip",
+          "size": 9029309
+        },
+        "linux-arm64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.2/app-aarch64-unknown-linux-musl.zip",
+          "sha256": "526e2286d77533cfd8b231c0877befb412dafcf4fa0479974e8dc2c24ef781d0",
+          "format": "zip",
+          "size": 8688190
+        },
+        "windows-amd64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.2/app-x86_64-pc-windows-msvc.zip",
+          "sha256": "7d5a83bf2f9a4020dc529df371537c860e7a665e52789ac67ef231123a6b4a7e",
+          "format": "zip",
+          "size": 16512569,
+          "bins": [
+            {
+              "name": "ast-grep",
+              "path": "ast-grep.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.2/app-aarch64-pc-windows-msvc.zip",
+          "sha256": "bceb859b8d9adb68398bff129ef9ea34dd045e81a5b304732a54d310adf599a5",
+          "format": "zip",
+          "size": 15777239,
+          "bins": [
+            {
+              "name": "ast-grep",
+              "path": "ast-grep.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "0.51.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.1/app-x86_64-apple-darwin.zip",
+          "sha256": "302b92868fa1b0439f0927b1f31668e03636b12a8e646fb1a3cd8de816c78242",
+          "format": "zip",
+          "size": 8782573
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.1/app-aarch64-apple-darwin.zip",
+          "sha256": "a95772097b4d02bd9d45ed63b300c37041ae3c36632b3bf19250cc7c10187dc4",
+          "format": "zip",
+          "size": 8698737
+        },
+        "windows-amd64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.1/app-x86_64-pc-windows-msvc.zip",
+          "sha256": "12a0cefb77498820ef6fb302ed8758cbda39be87d4c15120dc74c1dea968a50d",
+          "format": "zip",
+          "size": 16460061,
+          "bins": [
+            {
+              "name": "ast-grep",
+              "path": "ast-grep.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/ast-grep/ast-grep/releases/download/0.51.1/app-aarch64-pc-windows-msvc.zip",
+          "sha256": "8b3f8fed40e99e0fa4df050859d2897fce454cba262d903486dc12a464237126",
+          "format": "zip",
+          "size": 15636991,
+          "bins": [
+            {
+              "name": "ast-grep",
+              "path": "ast-grep.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

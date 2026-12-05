@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "name": "pint",
+  "type": "tool",
+  "description": "Laravel Pint, the opinionated PHP code style fixer; runs with your PHP",
+  "homepage": "https://laravel.com/docs/pint",
+  "bins": [
+    {
+      "name": "pint",
+      "path": "pint.phar",
+      "via": "php"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.32.3",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.3/pint.phar",
+          "sha256": "b14befa2199fb2cd4b468d37e25a1feeb29088c70c1d077ff260d496ab0b38b9",
+          "format": "raw",
+          "size": 3813536
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.3/pint.phar",
+          "sha256": "b14befa2199fb2cd4b468d37e25a1feeb29088c70c1d077ff260d496ab0b38b9",
+          "format": "raw",
+          "size": 3813536
+        },
+        "linux-amd64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.3/pint.phar",
+          "sha256": "b14befa2199fb2cd4b468d37e25a1feeb29088c70c1d077ff260d496ab0b38b9",
+          "format": "raw",
+          "size": 3813536
+        },
+        "linux-arm64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.3/pint.phar",
+          "sha256": "b14befa2199fb2cd4b468d37e25a1feeb29088c70c1d077ff260d496ab0b38b9",
+          "format": "raw",
+          "size": 3813536
+        },
+        "windows-amd64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.3/pint.phar",
+          "sha256": "b14befa2199fb2cd4b468d37e25a1feeb29088c70c1d077ff260d496ab0b38b9",
+          "format": "raw",
+          "size": 3813536
+        },
+        "windows-arm64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.3/pint.phar",
+          "sha256": "b14befa2199fb2cd4b468d37e25a1feeb29088c70c1d077ff260d496ab0b38b9",
+          "format": "raw",
+          "size": 3813536
+        }
+      }
+    },
+    {
+      "version": "1.32.2",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.2/pint.phar",
+          "sha256": "e37b84b802fcac709a9347090d21d1be7259b295064785a81bec967298939105",
+          "format": "raw",
+          "size": 3813543
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.2/pint.phar",
+          "sha256": "e37b84b802fcac709a9347090d21d1be7259b295064785a81bec967298939105",
+          "format": "raw",
+          "size": 3813543
+        },
+        "linux-amd64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.2/pint.phar",
+          "sha256": "e37b84b802fcac709a9347090d21d1be7259b295064785a81bec967298939105",
+          "format": "raw",
+          "size": 3813543
+        },
+        "linux-arm64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.2/pint.phar",
+          "sha256": "e37b84b802fcac709a9347090d21d1be7259b295064785a81bec967298939105",
+          "format": "raw",
+          "size": 3813543
+        },
+        "windows-amd64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.2/pint.phar",
+          "sha256": "e37b84b802fcac709a9347090d21d1be7259b295064785a81bec967298939105",
+          "format": "raw",
+          "size": 3813543
+        },
+        "windows-arm64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.2/pint.phar",
+          "sha256": "e37b84b802fcac709a9347090d21d1be7259b295064785a81bec967298939105",
+          "format": "raw",
+          "size": 3813543
+        }
+      }
+    },
+    {
+      "version": "1.32.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.1/pint.phar",
+          "sha256": "8af85d94c4b6ada1d90099ff1f2bc32e2c88538649473236719c519c69e34e5f",
+          "format": "raw",
+          "size": 3761217
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.1/pint.phar",
+          "sha256": "8af85d94c4b6ada1d90099ff1f2bc32e2c88538649473236719c519c69e34e5f",
+          "format": "raw",
+          "size": 3761217
+        },
+        "linux-amd64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.1/pint.phar",
+          "sha256": "8af85d94c4b6ada1d90099ff1f2bc32e2c88538649473236719c519c69e34e5f",
+          "format": "raw",
+          "size": 3761217
+        },
+        "linux-arm64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.1/pint.phar",
+          "sha256": "8af85d94c4b6ada1d90099ff1f2bc32e2c88538649473236719c519c69e34e5f",
+          "format": "raw",
+          "size": 3761217
+        },
+        "windows-amd64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.1/pint.phar",
+          "sha256": "8af85d94c4b6ada1d90099ff1f2bc32e2c88538649473236719c519c69e34e5f",
+          "format": "raw",
+          "size": 3761217
+        },
+        "windows-arm64": {
+          "url": "https://github.com/laravel/pint/releases/download/v1.32.1/pint.phar",
+          "sha256": "8af85d94c4b6ada1d90099ff1f2bc32e2c88538649473236719c519c69e34e5f",
+          "format": "raw",
+          "size": 3761217
+        }
+      }
+    }
+  ]
+}

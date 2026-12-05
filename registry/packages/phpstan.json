@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "name": "phpstan",
+  "type": "tool",
+  "description": "PHPStan, the PHP static analysis tool; runs with your PHP",
+  "homepage": "https://phpstan.org",
+  "bins": [
+    {
+      "name": "phpstan",
+      "path": "phpstan.phar",
+      "via": "php"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.4.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.4.0/phpstan.phar",
+          "sha256": "1c11abdb3f030d51decea6c533be6d1f7145c672a06bb1213e466857c2a57b76",
+          "format": "raw",
+          "size": 32268652
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.4.0/phpstan.phar",
+          "sha256": "1c11abdb3f030d51decea6c533be6d1f7145c672a06bb1213e466857c2a57b76",
+          "format": "raw",
+          "size": 32268652
+        },
+        "linux-amd64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.4.0/phpstan.phar",
+          "sha256": "1c11abdb3f030d51decea6c533be6d1f7145c672a06bb1213e466857c2a57b76",
+          "format": "raw",
+          "size": 32268652
+        },
+        "linux-arm64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.4.0/phpstan.phar",
+          "sha256": "1c11abdb3f030d51decea6c533be6d1f7145c672a06bb1213e466857c2a57b76",
+          "format": "raw",
+          "size": 32268652
+        },
+        "windows-amd64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.4.0/phpstan.phar",
+          "sha256": "1c11abdb3f030d51decea6c533be6d1f7145c672a06bb1213e466857c2a57b76",
+          "format": "raw",
+          "size": 32268652
+        },
+        "windows-arm64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.4.0/phpstan.phar",
+          "sha256": "1c11abdb3f030d51decea6c533be6d1f7145c672a06bb1213e466857c2a57b76",
+          "format": "raw",
+          "size": 32268652
+        }
+      }
+    },
+    {
+      "version": "2.3.7",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.3.7/phpstan.phar",
+          "sha256": "87fa9aa451bb9b61d7c65d40ec7d14d5bab67e3ad74ce75a09b3140d6f22631a",
+          "format": "raw",
+          "size": 31109688
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.3.7/phpstan.phar",
+          "sha256": "87fa9aa451bb9b61d7c65d40ec7d14d5bab67e3ad74ce75a09b3140d6f22631a",
+          "format": "raw",
+          "size": 31109688
+        },
+        "linux-amd64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.3.7/phpstan.phar",
+          "sha256": "87fa9aa451bb9b61d7c65d40ec7d14d5bab67e3ad74ce75a09b3140d6f22631a",
+          "format": "raw",
+          "size": 31109688
+        },
+        "linux-arm64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.3.7/phpstan.phar",
+          "sha256": "87fa9aa451bb9b61d7c65d40ec7d14d5bab67e3ad74ce75a09b3140d6f22631a",
+          "format": "raw",
+          "size": 31109688
+        },
+        "windows-amd64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.3.7/phpstan.phar",
+          "sha256": "87fa9aa451bb9b61d7c65d40ec7d14d5bab67e3ad74ce75a09b3140d6f22631a",
+          "format": "raw",
+          "size": 31109688
+        },
+        "windows-arm64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.3.7/phpstan.phar",
+          "sha256": "87fa9aa451bb9b61d7c65d40ec7d14d5bab67e3ad74ce75a09b3140d6f22631a",
+          "format": "raw",
+          "size": 31109688
+        }
+      }
+    },
+    {
+      "version": "2.3.6",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.3.6/phpstan.phar",
+          "sha256": "bd5af896c8eb831e10873a4407c37ac33118dcd88de4ea77e13cd6e6702a41cc",
+          "format": "raw",
+          "size": 31099758
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.3.6/phpstan.phar",
+          "sha256": "bd5af896c8eb831e10873a4407c37ac33118dcd88de4ea77e13cd6e6702a41cc",
+          "format": "raw",
+          "size": 31099758
+        },
+        "linux-amd64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.3.6/phpstan.phar",
+          "sha256": "bd5af896c8eb831e10873a4407c37ac33118dcd88de4ea77e13cd6e6702a41cc",
+          "format": "raw",
+          "size": 31099758
+        },
+        "linux-arm64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.3.6/phpstan.phar",
+          "sha256": "bd5af896c8eb831e10873a4407c37ac33118dcd88de4ea77e13cd6e6702a41cc",
+          "format": "raw",
+          "size": 31099758
+        },
+        "windows-amd64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.3.6/phpstan.phar",
+          "sha256": "bd5af896c8eb831e10873a4407c37ac33118dcd88de4ea77e13cd6e6702a41cc",
+          "format": "raw",
+          "size": 31099758
+        },
+        "windows-arm64": {
+          "url": "https://github.com/phpstan/phpstan/releases/download/2.3.6/phpstan.phar",
+          "sha256": "bd5af896c8eb831e10873a4407c37ac33118dcd88de4ea77e13cd6e6702a41cc",
+          "format": "raw",
+          "size": 31099758
+        }
+      }
+    }
+  ]
+}
