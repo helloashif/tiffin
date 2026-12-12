@@ -1,0 +1,528 @@
+{
+  "schema": 1,
+  "serial": 1797097966,
+  "generated": "2026-12-12T17:52:46.740570819Z",
+  "expires": "2027-01-11T17:52:46.740570819Z",
+  "packages": [
+    {
+      "name": "actionlint",
+      "type": "tool",
+      "description": "actionlint, the static checker for GitHub Actions workflow files",
+      "path": "packages/actionlint.json",
+      "sha256": "73989f4db9a8c7f68800fb8494dc8a2ee810267e8d45a002ca12d7e4ae0445cc",
+      "size": 6695
+    },
+    {
+      "name": "ast-grep",
+      "type": "tool",
+      "description": "ast-grep, structural search, lint and rewrite for code",
+      "path": "packages/ast-grep.json",
+      "sha256": "b94319a67b1924427a83836add47469063c09f09117ada6676911fd23a2906f1",
+      "size": 5930
+    },
+    {
+      "name": "biome",
+      "type": "tool",
+      "description": "Biome, the fast formatter and linter for JavaScript, TypeScript, JSX, JSON and CSS",
+      "path": "packages/biome.json",
+      "sha256": "36ae267bd15686224418c8cb03a8faa6d39aa252acdf805a7db64f58ff4cf171",
+      "size": 6542
+    },
+    {
+      "name": "buf",
+      "type": "tool",
+      "description": "Buf CLI: Protocol Buffers linter, breaking change detector and code generator",
+      "path": "packages/buf.json",
+      "sha256": "107adc62e712d46cd521841d5dfec7d9291eb7e777a2c50a2b1b62c57abb3cc5",
+      "size": 6174
+    },
+    {
+      "name": "bun",
+      "type": "runtime",
+      "description": "Bun, the JavaScript runtime, package manager and bundler",
+      "path": "packages/bun.json",
+      "sha256": "9bd68fad0cad6f98329b1f8f951a02cf21e465fd69aee6fcd4a6461dd6060cf2",
+      "size": 6634
+    },
+    {
+      "name": "cloudflared",
+      "type": "tool",
+      "description": "Cloudflare Tunnel client: tiffin share gives a site a public https URL",
+      "path": "packages/cloudflared.json",
+      "sha256": "e8f68b27cabbb020768b348520f30958dd24b24bc375cd95eb0692544c5e46fb",
+      "size": 11457
+    },
+    {
+      "name": "composer",
+      "type": "tool",
+      "description": "Dependency manager for PHP",
+      "path": "packages/composer.json",
+      "sha256": "d065d26d254d64b1b46c55612ec7701b7fc423fdfffe6f8429ec2d8eb5ea049e",
+      "size": 8761
+    },
+    {
+      "name": "dbmate",
+      "type": "tool",
+      "description": "dbmate, a lightweight, framework-agnostic database migration tool",
+      "path": "packages/dbmate.json",
+      "sha256": "02f9d057f59d994b2896bc9fe9c6d6350338891152909196eec7706f0db2fcd9",
+      "size": 5069
+    },
+    {
+      "name": "deno",
+      "type": "runtime",
+      "description": "Deno, the JavaScript and TypeScript runtime",
+      "path": "packages/deno.json",
+      "sha256": "b2dd5c096a5f69ac98e9bdaa9ea1efed97da58868c57daa8638bc89a48d63e4c",
+      "size": 6407
+    },
+    {
+      "name": "deployer",
+      "type": "tool",
+      "description": "Deployer, the PHP deployment tool (dep); runs with your PHP",
+      "path": "packages/deployer.json",
+      "sha256": "4f32a74150e20332cfa9b1b3c4e86fbba913f8147059841115ea69b527b2b28f",
+      "size": 5420
+    },
+    {
+      "name": "dive",
+      "type": "tool",
+      "description": "dive, explore a container image layer by layer and find wasted space",
+      "path": "packages/dive.json",
+      "sha256": "744db44c36bae3c1648b26ea076789f4baec29883ad8c5aef6f56c8e7a847812",
+      "size": 6463
+    },
+    {
+      "name": "dotnet",
+      "type": "runtime",
+      "description": "The .NET SDK: C#, F#, ASP.NET Core and the dotnet tool",
+      "path": "packages/dotnet.json",
+      "sha256": "5a7cfa5894426aff66178c1a093a87748875b491f13a922697003cad0b204ed0",
+      "size": 4465
+    },
+    {
+      "name": "duckdb",
+      "type": "tool",
+      "description": "DuckDB CLI: fast in-process analytical SQL database shell",
+      "path": "packages/duckdb.json",
+      "sha256": "02a77ef8411658ff67dc38d9d83c275d0c593d04454de7678717e47622235b75",
+      "size": 4386
+    },
+    {
+      "name": "erlang",
+      "type": "runtime",
+      "description": "Erlang/OTP: erl, erlc and escript (RabbitMQ and Elixir run on it)",
+      "path": "packages/erlang.json",
+      "sha256": "4dd42befde6a47c2bb9e022c6ec564551f89659c04b31f7e01fde3f86ca76080",
+      "size": 6736
+    },
+    {
+      "name": "gh",
+      "type": "tool",
+      "description": "GitHub CLI: pull requests, issues, releases and Actions from the terminal",
+      "path": "packages/gh.json",
+      "sha256": "bf03c30421cc30618dfe0abd85c674f0156bbdc5d38de7be6db9ee3184125580",
+      "size": 6572
+    },
+    {
+      "name": "git",
+      "type": "runtime",
+      "description": "Git for Windows (MinGit): git for Composer, npm and your terminal",
+      "path": "packages/git.json",
+      "sha256": "bff4004030359a47c072aab6d2f65ee8e22532dca192c192e66da9d0c59f4d46",
+      "size": 3039
+    },
+    {
+      "name": "gitleaks",
+      "type": "tool",
+      "description": "Gitleaks: find secrets such as passwords and API keys in git repositories",
+      "path": "packages/gitleaks.json",
+      "sha256": "0b32eda8acf3792146b62e1692640f9e92c223a36654558bb4577f595a39b6cb",
+      "size": 5766
+    },
+    {
+      "name": "gleam",
+      "type": "runtime",
+      "description": "Gleam, the type-safe functional language for Erlang and JavaScript",
+      "path": "packages/gleam.json",
+      "sha256": "26d4785545669aca7f428931a52fa27db5f7b703010c6cdc35fc6e8bf23fa653",
+      "size": 6730
+    },
+    {
+      "name": "go",
+      "type": "runtime",
+      "description": "The Go programming language",
+      "path": "packages/go.json",
+      "sha256": "ff3683b6672dcb34648cf3673eb6705f751ba08fa75c11a36495552182e3a1ac",
+      "size": 190963
+    },
+    {
+      "name": "golang-migrate",
+      "type": "tool",
+      "description": "golang-migrate: database migrations from the command line (migrate)",
+      "path": "packages/golang-migrate.json",
+      "sha256": "2f76b886e2f93f7cd62a3037447dce748d8028639dcd43cf8d33f217d942bc8c",
+      "size": 4511
+    },
+    {
+      "name": "golangci-lint",
+      "type": "tool",
+      "description": "golangci-lint, the fast runner for Go linters",
+      "path": "packages/golangci-lint.json",
+      "sha256": "a5866a878ae23118265c788da8da0fcd53ad3639461092526a6e814db2db1a7d",
+      "size": 7287
+    },
+    {
+      "name": "grpcurl",
+      "type": "tool",
+      "description": "grpcurl, command-line tool for interacting with gRPC servers (like curl for gRPC)",
+      "path": "packages/grpcurl.json",
+      "sha256": "d43393bf32e4d88344757b8ed5cb8c09a39e4a4b674e0d1284b68865c8a63be4",
+      "size": 2425
+    },
+    {
+      "name": "helm",
+      "type": "tool",
+      "description": "Helm, the package manager for Kubernetes",
+      "path": "packages/helm.json",
+      "sha256": "ac16c52ceef3b9110d3d6d10029e6c5c8b6d1c88b3ff134f323be235aa06a8b6",
+      "size": 5604
+    },
+    {
+      "name": "hurl",
+      "type": "tool",
+      "description": "Hurl, run and test HTTP requests defined in plain text",
+      "path": "packages/hurl.json",
+      "sha256": "64bfd2cec4237a9643caabda73b8d52a1ce8a058db540422b9f0cca2caeee21c",
+      "size": 6046
+    },
+    {
+      "name": "hyperfine",
+      "type": "tool",
+      "description": "hyperfine, the command-line benchmarking tool",
+      "path": "packages/hyperfine.json",
+      "sha256": "71febc5f2e5ac8bf432ccae56f099c41dea5ff8367c0978538fa2135c0a73f35",
+      "size": 6435
+    },
+    {
+      "name": "java",
+      "type": "runtime",
+      "description": "Java: Eclipse Temurin JDKs (OpenJDK), the long-term-support releases",
+      "path": "packages/java.json",
+      "sha256": "76fb14acd3aa8cc11e95440d6150bd4461b26c076419ab89b254ad99c0130cfc",
+      "size": 14149
+    },
+    {
+      "name": "jq",
+      "type": "tool",
+      "description": "jq, the command-line JSON processor",
+      "path": "packages/jq.json",
+      "sha256": "40c1a595454f2c05808d81b9133de7541552808ee8c7a0de072d0a187563cc52",
+      "size": 5223
+    },
+    {
+      "name": "just",
+      "type": "tool",
+      "description": "just, a handy way to save and run project-specific commands",
+      "path": "packages/just.json",
+      "sha256": "0541eb99a9b3e424bfe34c041f1f8ae7450df341b117c83271b6eaffd6c8dd2d",
+      "size": 6540
+    },
+    {
+      "name": "k6",
+      "type": "tool",
+      "description": "Grafana k6, the load testing tool scripted in JavaScript",
+      "path": "packages/k6.json",
+      "sha256": "60146bea3c5a1a4345ac4aff53d4d48b4bd58794fe21b8e300c81fb57b7f01e1",
+      "size": 5369
+    },
+    {
+      "name": "kubectl",
+      "type": "tool",
+      "description": "kubectl, the Kubernetes command-line tool",
+      "path": "packages/kubectl.json",
+      "sha256": "aac30d20392564774f145c6f5fd04a5825aa4c99fdccf451616cd58005ebc1a7",
+      "size": 5419
+    },
+    {
+      "name": "laravel-cli",
+      "type": "tool",
+      "description": "The Laravel CLI: laravel new, laravel dev",
+      "path": "packages/laravel-cli.json",
+      "sha256": "e2488fde9b818bca47320d52404b2941fc3db0ccaccfd8a6f875f0357f2c2aa5",
+      "size": 7005
+    },
+    {
+      "name": "lazygit",
+      "type": "tool",
+      "description": "lazygit, a simple terminal UI for git",
+      "path": "packages/lazygit.json",
+      "sha256": "54869e05ae73ebf61eed9d0cb55fe1ab062391d910b1154acbe0f4eda8f2606b",
+      "size": 6673
+    },
+    {
+      "name": "mariadb",
+      "type": "service",
+      "description": "MariaDB database server",
+      "path": "packages/mariadb.json",
+      "sha256": "782c46679ba1c0f7023ee8e089b4ff2c226667c213c419a77cdff3169948a04e",
+      "size": 19123
+    },
+    {
+      "name": "meilisearch",
+      "type": "service",
+      "description": "Meilisearch, the search engine for Laravel Scout (MIT); no master key, for local use",
+      "path": "packages/meilisearch.json",
+      "sha256": "af45153b85bd138aac2a6b805e4cf09a1fc4accf69ef7faf88e7f7136cbd61ad",
+      "size": 7568
+    },
+    {
+      "name": "mongodb",
+      "type": "service",
+      "description": "MongoDB Community Server, the document database, with mongosh 2.14.4",
+      "path": "packages/mongodb.json",
+      "sha256": "213c4cd46b216fdf9f57b54e32ea53648bb9675c7f3418bcc88a2a500364fc1b",
+      "size": 12669
+    },
+    {
+      "name": "mysql",
+      "type": "service",
+      "description": "MySQL database server (Oracle's builds)",
+      "path": "packages/mysql.json",
+      "sha256": "a6df784903f9cb5918edf6896cd530d505a9e2381d712f8d3540f2b6df008032",
+      "size": 18469
+    },
+    {
+      "name": "nats",
+      "type": "service",
+      "description": "NATS Server, high-performance cloud-native messaging system (JetStream enabled)",
+      "path": "packages/nats.json",
+      "sha256": "edf8f4bc44816f94fdf190239ad8b534cdec547ba7b20fbb84ab4e180c18ea4c",
+      "size": 7656
+    },
+    {
+      "name": "node",
+      "type": "runtime",
+      "description": "JavaScript runtime built on V8",
+      "path": "packages/node.json",
+      "sha256": "5f7432737687c92d4d397fc33ecd1b9ff34f1341d93e0c45472e174b9c645ccc",
+      "size": 558396
+    },
+    {
+      "name": "opentofu",
+      "type": "tool",
+      "description": "OpenTofu, the open-source infrastructure as code tool (tofu)",
+      "path": "packages/opentofu.json",
+      "sha256": "cdd4ec958346f9d20f6d2b2996fa0883103bcc18b989ba69c6624271dbb22881",
+      "size": 6544
+    },
+    {
+      "name": "php-cs-fixer",
+      "type": "tool",
+      "description": "PHP CS Fixer: fix PHP code to follow coding standards; runs with your PHP",
+      "path": "packages/php-cs-fixer.json",
+      "sha256": "f9363488e688053276e0e014232f2e7078a271d174dd16841cd31e47c26f03b4",
+      "size": 5711
+    },
+    {
+      "name": "php",
+      "type": "runtime",
+      "description": "The PHP language (CLI)",
+      "path": "packages/php.json",
+      "sha256": "097790add48509273c423c4359ce74db63d6e597cf6701c0d8df855f8b77f4ed",
+      "size": 26452
+    },
+    {
+      "name": "phpstan",
+      "type": "tool",
+      "description": "PHPStan, the PHP static analysis tool; runs with your PHP",
+      "path": "packages/phpstan.json",
+      "sha256": "6f93631d3564905e89049f49afcf6b449d059b4223f0b1a47e921027b43cda29",
+      "size": 5365
+    },
+    {
+      "name": "pint",
+      "type": "tool",
+      "description": "Laravel Pint, the opinionated PHP code style fixer; runs with your PHP",
+      "path": "packages/pint.json",
+      "sha256": "2f807d6456fcb2ce4de6559b843dd404ced16520dc289d97d93b339b564517e5",
+      "size": 5292
+    },
+    {
+      "name": "pnpm",
+      "type": "tool",
+      "description": "pnpm, the fast, disk-efficient JavaScript package manager (standalone, no Node.js needed)",
+      "path": "packages/pnpm.json",
+      "sha256": "f40665c01041142ad09289cfd17e2d08186be8ad1d886e1d87cdb5a088d35f81",
+      "size": 6259
+    },
+    {
+      "name": "postgres",
+      "type": "service",
+      "description": "PostgreSQL database server and client tools",
+      "path": "packages/postgres.json",
+      "sha256": "ac64477393e784370dc4337b94680ab0db9c037245c28eedafe0356c28fa873a",
+      "size": 77194
+    },
+    {
+      "name": "psalm",
+      "type": "tool",
+      "description": "Psalm, the PHP static analysis tool; runs with your PHP",
+      "path": "packages/psalm.json",
+      "sha256": "7f0752365d0aa760996d28303e54bb0ff64009bc909adcb8ba6cebe93cada03f",
+      "size": 5268
+    },
+    {
+      "name": "python",
+      "type": "runtime",
+      "description": "The Python programming language (python-build-standalone builds)",
+      "path": "packages/python.json",
+      "sha256": "2af9e4cc8dcff0f95f686b6165ccf96a02f37231f891b68659563c81488d6c04",
+      "size": 69754
+    },
+    {
+      "name": "qdrant",
+      "type": "service",
+      "description": "Qdrant, high-performance vector database and similarity search engine",
+      "path": "packages/qdrant.json",
+      "sha256": "157981e75100c2270cf67a10dcb59cecea8786b1bb7fe402d5f6dfbbe64301ca",
+      "size": 5936
+    },
+    {
+      "name": "rabbitmq",
+      "type": "service",
+      "description": "RabbitMQ, the message broker (Laravel queues over AMQP); runs on Erlang",
+      "path": "packages/rabbitmq.json",
+      "sha256": "58a968d04cdbbb7c5896abe8f4f17086eace631de3159965450ece052c704125",
+      "size": 7912
+    },
+    {
+      "name": "rust",
+      "type": "runtime",
+      "description": "The Rust toolchain: cargo, rustc, clippy and rustfmt",
+      "path": "packages/rust.json",
+      "sha256": "a6c6c2a8e2efe9b9166adb6d83b12b39871d1adb844acfc14c19a8814c7c50a7",
+      "size": 11961
+    },
+    {
+      "name": "shellcheck",
+      "type": "tool",
+      "description": "ShellCheck, the static analysis tool for shell scripts",
+      "path": "packages/shellcheck.json",
+      "sha256": "218fa230430e5eb256832689dab6a8f3667c276ba897ce45eecdbfeb8405b3c4",
+      "size": 3881
+    },
+    {
+      "name": "silo",
+      "type": "service",
+      "description": "Silo, the maintained fork of MinIO: S3-compatible object storage (AGPL-3.0); also answers to minio",
+      "path": "packages/silo.json",
+      "sha256": "feda186cd78c96c311c422349cc5cf28a8e893b8ee9ba6d492199c17437727ef",
+      "size": 7591
+    },
+    {
+      "name": "sqlc",
+      "type": "tool",
+      "description": "sqlc, generate type-safe code from SQL",
+      "path": "packages/sqlc.json",
+      "sha256": "9d819811ce1b79eb985f524d3e69acca8611731cd5b368d121f5d2ef1bc8f3f1",
+      "size": 6003
+    },
+    {
+      "name": "stripe",
+      "type": "tool",
+      "description": "Stripe CLI: forward webhooks to a local site, trigger test events, call the API",
+      "path": "packages/stripe.json",
+      "sha256": "90cc2c9c726079bd32aa56825df4ca82cede5b5c0eb45f9fb01a3009f95b0e41",
+      "size": 5353
+    },
+    {
+      "name": "symfony-cli",
+      "type": "tool",
+      "description": "Symfony CLI: create and run Symfony projects, check security advisories",
+      "path": "packages/symfony-cli.json",
+      "sha256": "752abafa50fec33b48723ccfb8d95de121fb998dd61983e2bfde3ce04887d09a",
+      "size": 5382
+    },
+    {
+      "name": "tailwindcss",
+      "type": "tool",
+      "description": "Tailwind CSS standalone CLI: compile Tailwind CSS without Node.js",
+      "path": "packages/tailwindcss.json",
+      "sha256": "6a3686d1237e16b8812c48c912b21011a4ba3388014ab99e361d997f87e2bb32",
+      "size": 5286
+    },
+    {
+      "name": "task",
+      "type": "tool",
+      "description": "Task, a task runner and build tool driven by Taskfile.yml",
+      "path": "packages/task.json",
+      "sha256": "670c532ecbb2531493a75fe6de4006f44f6865ca6f8912abba5438f64796e032",
+      "size": 6295
+    },
+    {
+      "name": "trivy",
+      "type": "tool",
+      "description": "Trivy: find vulnerabilities, misconfigurations and secrets in containers and code",
+      "path": "packages/trivy.json",
+      "sha256": "8e24bacbced15dbf135611b801b743a54081327db95f4e0c8f4c1418a45faea3",
+      "size": 5314
+    },
+    {
+      "name": "typesense",
+      "type": "service",
+      "description": "Typesense, the search engine for Laravel Scout (GPL-3.0); API key \"tiffin\", for local use",
+      "path": "packages/typesense.json",
+      "sha256": "3961cbd10b2f942bb8ed5e5e819e88575957db682822f4672f29a42010d8557a",
+      "size": 4402
+    },
+    {
+      "name": "typos",
+      "type": "tool",
+      "description": "typos, the source code spell checker",
+      "path": "packages/typos.json",
+      "sha256": "1f36d82fbe40cf071cfc03d0b7be0259607c6779b33cab90662059911f0c808d",
+      "size": 6671
+    },
+    {
+      "name": "uv",
+      "type": "tool",
+      "description": "uv, the fast Python package and project manager",
+      "path": "packages/uv.json",
+      "sha256": "9ca1069a35e07abd1437529d53ec92c80e45133390dc8f68ded0779e7dde11a9",
+      "size": 7275
+    },
+    {
+      "name": "valkey",
+      "type": "service",
+      "description": "Valkey, the Redis-compatible in-memory data store (BSD); also answers to redis-server and redis-cli",
+      "path": "packages/valkey.json",
+      "sha256": "0286e16b389e405aa4d23a4630888bb9f09734a5b60e855dfdab9ab55baf5550",
+      "size": 10811
+    },
+    {
+      "name": "wp-cli",
+      "type": "tool",
+      "description": "WP-CLI, the command line for WordPress",
+      "path": "packages/wp-cli.json",
+      "sha256": "361fab1475335249ce5b6dc8be952b82461b77f7ea72234f61099d364dbb582e",
+      "size": 5405
+    },
+    {
+      "name": "xh",
+      "type": "tool",
+      "description": "xh, a friendly and fast tool for sending HTTP requests (HTTPie-style)",
+      "path": "packages/xh.json",
+      "sha256": "cbe9c0ddabc6c85d5a06f39c8743e1b38785e053815b8d51dd4ffa2476b4286a",
+      "size": 5617
+    },
+    {
+      "name": "zig",
+      "type": "runtime",
+      "description": "Zig, the programming language and toolchain (also a C and C++ compiler)",
+      "path": "packages/zig.json",
+      "sha256": "5f61bb7f1e7b23084605dfcf4574707ab65d86db2b719776764d810c17d2c9d6",
+      "size": 6427
+    }
+  ]
+}

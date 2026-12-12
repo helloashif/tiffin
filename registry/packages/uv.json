@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "name": "uv",
+  "type": "tool",
+  "description": "uv, the fast Python package and project manager",
+  "homepage": "https://docs.astral.sh/uv/",
+  "bins": [
+    {
+      "name": "uv",
+      "path": "uv"
+    },
+    {
+      "name": "uvx",
+      "path": "uvx"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.13.15",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-apple-darwin.tar.gz",
+          "sha256": "75e3ab5a3697d6dcc63c1a164d22e1737b7f3d14f81ee0a139eae6727f95def5",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 18025455
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-apple-darwin.tar.gz",
+          "sha256": "fd5de59c5e2bb987ee79ecfc4176973a0ad0befa8a8833e2dbf09a17678a6c21",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 14977747
+        },
+        "linux-amd64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "9312d81a64fc84137f4dadcd7159dbe5d646abb5d1d409a7f3c5a3ba2f6eed3b",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 19281840
+        },
+        "linux-arm64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "eab6756903bfbaf27015064efa62cf673666824af90cae099f5ba309005fd133",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 17731596
+        },
+        "windows-amd64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-x86_64-pc-windows-msvc.zip",
+          "sha256": "acd56d3aa1f34368c52f7f5d3230abdf3e17f43247c396c0096821f5219b5c6c",
+          "format": "zip",
+          "size": 16060919,
+          "bins": [
+            {
+              "name": "uv",
+              "path": "uv.exe"
+            },
+            {
+              "name": "uvx",
+              "path": "uvx.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.15/uv-aarch64-pc-windows-msvc.zip",
+          "sha256": "3992b7145b046670430ef0b7797c6df30072f934c944cc3cd0ef67630eef2055",
+          "format": "zip",
+          "size": 16191729,
+          "bins": [
+            {
+              "name": "uv",
+              "path": "uv.exe"
+            },
+            {
+              "name": "uvx",
+              "path": "uvx.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "0.13.14",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-apple-darwin.tar.gz",
+          "sha256": "6d070845aa31c6733cc1e6e1900ffbbbfbaad6069a5a52a6ce5f745f179c9c3b",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 17900127
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-aarch64-apple-darwin.tar.gz",
+          "sha256": "698daab0890891db80485b6f400c1952b322c651f0a2a0213ce933da91e6a368",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 14966628
+        },
+        "linux-amd64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "9d643b9d7195db774996f9d1eaf6a3ca9e0a48dded21572014cc0b24ef551c26",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 19394235
+        },
+        "linux-arm64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "1ab3f15aa9ab8bb856dc183edd2348e4e0f6ec26733d89e3ebd1de4f4611c66f",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 17827532
+        },
+        "windows-amd64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-x86_64-pc-windows-msvc.zip",
+          "sha256": "6590eab7ee7abf178b34ac8213e3b9ecff61c79c04a4f84cc381481cd0269113",
+          "format": "zip",
+          "size": 16057989,
+          "bins": [
+            {
+              "name": "uv",
+              "path": "uv.exe"
+            },
+            {
+              "name": "uvx",
+              "path": "uvx.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.14/uv-aarch64-pc-windows-msvc.zip",
+          "sha256": "9324c585d3f3def97fb20f5964bb30c10356243dc814c334e2b053e40ce3078f",
+          "format": "zip",
+          "size": 16186643,
+          "bins": [
+            {
+              "name": "uv",
+              "path": "uv.exe"
+            },
+            {
+              "name": "uvx",
+              "path": "uvx.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "0.13.13",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-apple-darwin.tar.gz",
+          "sha256": "3d03adbdd9f943190a6cc21042396d084f5389a2f2fdeea947616ed8f39d90f5",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 17690728
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-aarch64-apple-darwin.tar.gz",
+          "sha256": "9e859ab62a9ad9a37ad8f33bb6982fd1529f1d6cd166355b77eb30fec703a5e5",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 14775736
+        },
+        "linux-amd64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "926d1122d4033fc7ff0d710d65430d98fdb2fad1fd527ee7fb78ad244910a271",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 19066733
+        },
+        "linux-arm64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "f6eab0649a3544e687ef5ecacac27130054fbbb53251f9bc97302bd10cd95fbe",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 17433667
+        },
+        "windows-amd64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-pc-windows-msvc.zip",
+          "sha256": "b656d0fee47bfac6d2656743c74131b248aaadcfa7359fa0b0c05b07d8ed576a",
+          "format": "zip",
+          "size": 15732878,
+          "bins": [
+            {
+              "name": "uv",
+              "path": "uv.exe"
+            },
+            {
+              "name": "uvx",
+              "path": "uvx.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-aarch64-pc-windows-msvc.zip",
+          "sha256": "c01879cbb34ff21add63abe9a3ff44ce164eebf630b559b9a0fc3776604a86b9",
+          "format": "zip",
+          "size": 15906291,
+          "bins": [
+            {
+              "name": "uv",
+              "path": "uv.exe"
+            },
+            {
+              "name": "uvx",
+              "path": "uvx.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

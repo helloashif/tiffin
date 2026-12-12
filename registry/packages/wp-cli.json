@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "name": "wp-cli",
+  "type": "tool",
+  "description": "WP-CLI, the command line for WordPress",
+  "homepage": "https://wp-cli.org",
+  "bins": [
+    {
+      "name": "wp",
+      "path": "wp-cli.phar",
+      "via": "php"
+    }
+  ],
+  "versions": [
+    {
+      "version": "3.0.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar",
+          "sha256": "9fa301a5a49818abc77f5a0c70656978487cefc53150c1abc3ac2562d733a161",
+          "format": "raw",
+          "size": 5828830
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar",
+          "sha256": "9fa301a5a49818abc77f5a0c70656978487cefc53150c1abc3ac2562d733a161",
+          "format": "raw",
+          "size": 5828830
+        },
+        "linux-amd64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar",
+          "sha256": "9fa301a5a49818abc77f5a0c70656978487cefc53150c1abc3ac2562d733a161",
+          "format": "raw",
+          "size": 5828830
+        },
+        "linux-arm64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar",
+          "sha256": "9fa301a5a49818abc77f5a0c70656978487cefc53150c1abc3ac2562d733a161",
+          "format": "raw",
+          "size": 5828830
+        },
+        "windows-amd64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar",
+          "sha256": "9fa301a5a49818abc77f5a0c70656978487cefc53150c1abc3ac2562d733a161",
+          "format": "raw",
+          "size": 5828830
+        },
+        "windows-arm64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.1/wp-cli-3.0.1.phar",
+          "sha256": "9fa301a5a49818abc77f5a0c70656978487cefc53150c1abc3ac2562d733a161",
+          "format": "raw",
+          "size": 5828830
+        }
+      }
+    },
+    {
+      "version": "3.0.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.0/wp-cli-3.0.0.phar",
+          "sha256": "c34f478b7094c3495aa52b03dc8a1957cd8edbfe22c619b45d0796a1f3d35f99",
+          "format": "raw",
+          "size": 5813269
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.0/wp-cli-3.0.0.phar",
+          "sha256": "c34f478b7094c3495aa52b03dc8a1957cd8edbfe22c619b45d0796a1f3d35f99",
+          "format": "raw",
+          "size": 5813269
+        },
+        "linux-amd64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.0/wp-cli-3.0.0.phar",
+          "sha256": "c34f478b7094c3495aa52b03dc8a1957cd8edbfe22c619b45d0796a1f3d35f99",
+          "format": "raw",
+          "size": 5813269
+        },
+        "linux-arm64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.0/wp-cli-3.0.0.phar",
+          "sha256": "c34f478b7094c3495aa52b03dc8a1957cd8edbfe22c619b45d0796a1f3d35f99",
+          "format": "raw",
+          "size": 5813269
+        },
+        "windows-amd64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.0/wp-cli-3.0.0.phar",
+          "sha256": "c34f478b7094c3495aa52b03dc8a1957cd8edbfe22c619b45d0796a1f3d35f99",
+          "format": "raw",
+          "size": 5813269
+        },
+        "windows-arm64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v3.0.0/wp-cli-3.0.0.phar",
+          "sha256": "c34f478b7094c3495aa52b03dc8a1957cd8edbfe22c619b45d0796a1f3d35f99",
+          "format": "raw",
+          "size": 5813269
+        }
+      }
+    },
+    {
+      "version": "2.12.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.12.0/wp-cli-2.12.0.phar",
+          "sha256": "ce34ddd838f7351d6759068d09793f26755463b4a4610a5a5c0a97b68220d85c",
+          "format": "raw",
+          "size": 7142777
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.12.0/wp-cli-2.12.0.phar",
+          "sha256": "ce34ddd838f7351d6759068d09793f26755463b4a4610a5a5c0a97b68220d85c",
+          "format": "raw",
+          "size": 7142777
+        },
+        "linux-amd64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.12.0/wp-cli-2.12.0.phar",
+          "sha256": "ce34ddd838f7351d6759068d09793f26755463b4a4610a5a5c0a97b68220d85c",
+          "format": "raw",
+          "size": 7142777
+        },
+        "linux-arm64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.12.0/wp-cli-2.12.0.phar",
+          "sha256": "ce34ddd838f7351d6759068d09793f26755463b4a4610a5a5c0a97b68220d85c",
+          "format": "raw",
+          "size": 7142777
+        },
+        "windows-amd64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.12.0/wp-cli-2.12.0.phar",
+          "sha256": "ce34ddd838f7351d6759068d09793f26755463b4a4610a5a5c0a97b68220d85c",
+          "format": "raw",
+          "size": 7142777
+        },
+        "windows-arm64": {
+          "url": "https://github.com/wp-cli/wp-cli/releases/download/v2.12.0/wp-cli-2.12.0.phar",
+          "sha256": "ce34ddd838f7351d6759068d09793f26755463b4a4610a5a5c0a97b68220d85c",
+          "format": "raw",
+          "size": 7142777
+        }
+      }
+    }
+  ]
+}

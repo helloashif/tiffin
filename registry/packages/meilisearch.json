@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "name": "meilisearch",
+  "type": "service",
+  "description": "Meilisearch, the search engine for Laravel Scout (MIT); no master key, for local use",
+  "homepage": "https://www.meilisearch.com",
+  "bins": [
+    {
+      "name": "meilisearch",
+      "path": "meilisearch"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.60.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-macos-amd64",
+          "sha256": "cb73fb03d2ccb913f0ca4ca5f2c0fe4afbd46666cd4f8d578511caf4a8265c2d",
+          "format": "raw",
+          "size": 349802152,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch"
+            }
+          ]
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-macos-apple-silicon",
+          "sha256": "e800373fab30225177a40a86196d9ec00cce4009f9c83207d4a735eec1c49c6a",
+          "format": "raw",
+          "size": 347158928,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch"
+            }
+          ]
+        },
+        "linux-amd64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-linux-amd64",
+          "sha256": "26c0be1309175050ce9b4d86b0f7653575af77595c1c4504a9892c1d1ecf7a27",
+          "format": "raw",
+          "size": 355871784,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch"
+            }
+          ]
+        },
+        "linux-arm64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-linux-aarch64",
+          "sha256": "c5a527e4b6eef3e1e31d557439388669711a4443f978899349cb50d8a47772a1",
+          "format": "raw",
+          "size": 349433272,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch"
+            }
+          ]
+        },
+        "windows-amd64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.1/meilisearch-windows-amd64.exe",
+          "sha256": "86ce09b09df50a0705bf4872c7c09e554122af1f2b9d0ff3ccbd92370ae6e2b3",
+          "format": "raw",
+          "size": 351623168,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.59.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-macos-amd64",
+          "sha256": "555e137586973d0fb92cc5c6ce4d11a5ab738361f47a7f100c00721e0fd33c53",
+          "format": "raw",
+          "size": 351443432,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch"
+            }
+          ]
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-macos-apple-silicon",
+          "sha256": "2a6c4dda0fcb3645bda7c5f02e90e3ce8c36f695bb01c8124bed8c2d7da12085",
+          "format": "raw",
+          "size": 348741728,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch"
+            }
+          ]
+        },
+        "linux-amd64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-linux-amd64",
+          "sha256": "12c6169aea785dca2b3d8ae75299e05a840c45cf385b5615e974c33da5f63e8b",
+          "format": "raw",
+          "size": 357509544,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch"
+            }
+          ]
+        },
+        "linux-arm64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-linux-aarch64",
+          "sha256": "657841931d4b6d944e74010eab586e9f3ef59398d1e001665aaf95e68f599e30",
+          "format": "raw",
+          "size": 351123856,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch"
+            }
+          ]
+        },
+        "windows-amd64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-windows-amd64.exe",
+          "sha256": "3cb7767a8bd6cfc83270fe7f01abdbc0159cac5e1ada6446aa2e9d51a3b54868",
+          "format": "raw",
+          "size": 353376768,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.58.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.58.0/meilisearch-macos-amd64",
+          "sha256": "4e6bace7db2162a96e742bce672b26072329b7673a2f13600ec4d1e3f811d1b3",
+          "format": "raw",
+          "size": 351410408,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch"
+            }
+          ]
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.58.0/meilisearch-macos-apple-silicon",
+          "sha256": "9b700b556f33932d8960569e867e137eb4cbc657dd6ac0e0f59578d3cdb54bf4",
+          "format": "raw",
+          "size": 348725616,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch"
+            }
+          ]
+        },
+        "linux-amd64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.58.0/meilisearch-linux-amd64",
+          "sha256": "5e217e1694450455dc557c3719a00472e567957e4fbc3bd82de2762ded2155b7",
+          "format": "raw",
+          "size": 357489568,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch"
+            }
+          ]
+        },
+        "linux-arm64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.58.0/meilisearch-linux-aarch64",
+          "sha256": "24851acfd3d97e46448eba05079c2aaefb1771e4baaae2f0281a7b38b7b6392f",
+          "format": "raw",
+          "size": 351123616,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch"
+            }
+          ]
+        },
+        "windows-amd64": {
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.58.0/meilisearch-windows-amd64.exe",
+          "sha256": "9199197db4a260ca079296de89364a1e2e725703dcefc44340c36f62d3bcf8fe",
+          "format": "raw",
+          "size": 353333248,
+          "bins": [
+            {
+              "name": "meilisearch",
+              "path": "meilisearch.exe"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "service": {
+    "port": 7700,
+    "data_dir": {
+      "per": "minor"
+    },
+    "run": {
+      "bin": "meilisearch",
+      "args": [
+        "--http-addr",
+        "127.0.0.1:{{port}}",
+        "--db-path",
+        "{{data_dir}}/data.ms",
+        "--dump-dir",
+        "{{data_dir}}/dumps",
+        "--snapshot-dir",
+        "{{data_dir}}/snapshots",
+        "--env",
+        "development",
+        "--no-analytics"
+      ]
+    },
+    "health": {
+      "probe": "tcp",
+      "timeout": 60
+    },
+    "stop": {
+      "signal": "term",
+      "grace": 15,
+      "kill_safe": true
+    }
+  }
+}

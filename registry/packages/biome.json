@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "name": "biome",
+  "type": "tool",
+  "description": "Biome, the fast formatter and linter for JavaScript, TypeScript, JSX, JSON and CSS",
+  "homepage": "https://biomejs.dev",
+  "bins": [
+    {
+      "name": "biome",
+      "path": "biome"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.6.11",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-darwin-x64",
+          "sha256": "5f0719892639cbc60736db80f904a17dfbe678ac8828400c2aa6f568cae2f8ed",
+          "format": "raw",
+          "size": 80420912
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-darwin-arm64",
+          "sha256": "d8242c51befc5685867cf6d103455e67a54a3de203f2287887806a95352f3f2b",
+          "format": "raw",
+          "size": 76725696
+        },
+        "linux-amd64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-x64",
+          "sha256": "c94c3ec02725db5bbeef2904990238f0321e8ba7c6a9f98b94f294719b0d3173",
+          "format": "raw",
+          "size": 88052216
+        },
+        "linux-arm64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-arm64",
+          "sha256": "d79702c12ec362865d8865a0ab4932797bb337bf3ab71377180bd7a174a0057e",
+          "format": "raw",
+          "size": 80231664
+        },
+        "windows-amd64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-win32-x64.exe",
+          "sha256": "e9d5bfdb7fbcad553b1b3633b2001c6bba7d0c231c59618aaca8e749d3b7eb07",
+          "format": "raw",
+          "size": 107469824,
+          "bins": [
+            {
+              "name": "biome",
+              "path": "biome.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-win32-arm64.exe",
+          "sha256": "ff540c335813319ad8e1b6f060b29aada0868199ba3f2d4ccc8a0f348289a186",
+          "format": "raw",
+          "size": 91935744,
+          "bins": [
+            {
+              "name": "biome",
+              "path": "biome.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2.6.10",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.10/biome-darwin-x64",
+          "sha256": "9c30ff311ce77153e89357f8149fcdaf8241290269f727250a08a334e94d4fdc",
+          "format": "raw",
+          "size": 79787480
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.10/biome-darwin-arm64",
+          "sha256": "2021b7210f3c6325b815ad53b2dbc6a51cad3938780968b938e992039abe24a4",
+          "format": "raw",
+          "size": 76112592
+        },
+        "linux-amd64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.10/biome-linux-x64",
+          "sha256": "9a81ccc455f1705939cd3220f8b5bc77cd726e2ab81cb7e9e60ecf1b1421bfc6",
+          "format": "raw",
+          "size": 87397592
+        },
+        "linux-arm64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.10/biome-linux-arm64",
+          "sha256": "3ffda97c1aaaf5bb7a5feb769a5ecd33abacc6bba2fd0ee78eefc97f73fdb823",
+          "format": "raw",
+          "size": 79568112
+        },
+        "windows-amd64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.10/biome-win32-x64.exe",
+          "sha256": "446814a3b7984c30b6dd97691ce5be77656f1971ca682d3d8c367d0ea09a95ff",
+          "format": "raw",
+          "size": 106627584,
+          "bins": [
+            {
+              "name": "biome",
+              "path": "biome.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.10/biome-win32-arm64.exe",
+          "sha256": "af20f6408bd42ed3562188fbe47f836fd318f82e371c2ec585ed3f0553dd8fb2",
+          "format": "raw",
+          "size": 91207168,
+          "bins": [
+            {
+              "name": "biome",
+              "path": "biome.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2.6.9",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-darwin-x64",
+          "sha256": "3613b6c703fdbbdb6353a350f245de8910dd81cf5af292b7df39054ea003a739",
+          "format": "raw",
+          "size": 91098000
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-darwin-arm64",
+          "sha256": "7c046458c6505ebb043f2e3402f17fbe185bf311e288ed51ed80cc38b102c6f5",
+          "format": "raw",
+          "size": 88233152
+        },
+        "linux-amd64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-linux-x64",
+          "sha256": "5409e32eb17b47e0d1d9bbf213b749eba1f9c35d8b18fbd2ee55971157918a57",
+          "format": "raw",
+          "size": 100221880
+        },
+        "linux-arm64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-linux-arm64",
+          "sha256": "df2dc6a7c8c0d094512e96e03318154d7412d7b405bc34dcf09a4508357cfdee",
+          "format": "raw",
+          "size": 92146000
+        },
+        "windows-amd64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-win32-x64.exe",
+          "sha256": "12ecf4622bd324046a4e2f0f469fb7c79254d77280277082a187183fa591b48a",
+          "format": "raw",
+          "size": 120830464,
+          "bins": [
+            {
+              "name": "biome",
+              "path": "biome.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-win32-arm64.exe",
+          "sha256": "eb4dd23f78c449218ba0d014ec0220c2abb7992b40ef112306785c806a1c537e",
+          "format": "raw",
+          "size": 103008256,
+          "bins": [
+            {
+              "name": "biome",
+              "path": "biome.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

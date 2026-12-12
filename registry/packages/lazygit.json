@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "name": "lazygit",
+  "type": "tool",
+  "description": "lazygit, a simple terminal UI for git",
+  "homepage": "https://github.com/jesseduffield/lazygit",
+  "bins": [
+    {
+      "name": "lazygit",
+      "path": "lazygit"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.68.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_x86_64.tar.gz",
+          "sha256": "c1959acf74a07087eb5892a7064981a16b8438973723950a2936d6e76a3b1901",
+          "format": "tar.gz",
+          "size": 8060951
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz",
+          "sha256": "fe9fec74347dd42eb82d89c85ad0cfc8182b127d64ab1abc10168ae5c810862e",
+          "format": "tar.gz",
+          "size": 7460940
+        },
+        "linux-amd64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz",
+          "sha256": "a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4",
+          "format": "tar.gz",
+          "size": 7922088
+        },
+        "linux-arm64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz",
+          "sha256": "13b33efd07da18bb72728c794aafbcd5a5f6dd21ad427a235e4edf161660ccce",
+          "format": "tar.gz",
+          "size": 7155634
+        },
+        "windows-amd64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_x86_64.zip",
+          "sha256": "b8268b59245b7c78267137000194ff23c9072c9d7797689b82f8c7f67e1687b8",
+          "format": "zip",
+          "size": 8167824,
+          "bins": [
+            {
+              "name": "lazygit",
+              "path": "lazygit.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_windows_arm64.zip",
+          "sha256": "842765e15b6fd4ac6460a689db2569bb3d051bdd59ce31742c8ff54e816804b0",
+          "format": "zip",
+          "size": 7270710,
+          "bins": [
+            {
+              "name": "lazygit",
+              "path": "lazygit.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "0.67.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_x86_64.tar.gz",
+          "sha256": "3038d8745ae35bba758351995967db76e7c5e8b88da80d0f86fb4f55211754eb",
+          "format": "tar.gz",
+          "size": 7665888
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_darwin_arm64.tar.gz",
+          "sha256": "aa022063125f758ba32acde9f983d86cf61ed29251bc591e15c663ff9db97f08",
+          "format": "tar.gz",
+          "size": 7117936
+        },
+        "linux-amd64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_x86_64.tar.gz",
+          "sha256": "0347b058ceccd067f412e6db1a40217a4161fca53663183ffe34d0ac429a3f87",
+          "format": "tar.gz",
+          "size": 7545602
+        },
+        "linux-arm64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_linux_arm64.tar.gz",
+          "sha256": "9d526b51c288110f5bf5d799075ba877705d350ca19537d2b8d8a7c8e5c2b1db",
+          "format": "tar.gz",
+          "size": 6841043
+        },
+        "windows-amd64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_x86_64.zip",
+          "sha256": "beda3b6aa59d78224264d2b98748c231bb34b66525e5553b66af7c854a64a24e",
+          "format": "zip",
+          "size": 7787606,
+          "bins": [
+            {
+              "name": "lazygit",
+              "path": "lazygit.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.67.0/lazygit_0.67.0_windows_arm64.zip",
+          "sha256": "c0508ad1c2dfc4cb20e87d2ece1c326d3ccdc66e18a985ebfea7655da06f025d",
+          "format": "zip",
+          "size": 6942464,
+          "bins": [
+            {
+              "name": "lazygit",
+              "path": "lazygit.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "0.66.3",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_darwin_x86_64.tar.gz",
+          "sha256": "f6c116c09b960842351e3e142cc8be1784de611f19d09920421bd7639cccd30b",
+          "format": "tar.gz",
+          "size": 7454863
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_darwin_arm64.tar.gz",
+          "sha256": "6873e6b7a538b521c4d7ff3f76ec49e6dcafa41e6053a6aae33c12f62663e163",
+          "format": "tar.gz",
+          "size": 6934054
+        },
+        "linux-amd64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_linux_x86_64.tar.gz",
+          "sha256": "0a23f429a95f0d09db298b3c291536d818de066aa5a85c255806f0490ff6656b",
+          "format": "tar.gz",
+          "size": 7337304
+        },
+        "linux-arm64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_linux_arm64.tar.gz",
+          "sha256": "ac0b48237f3d0283813e7154ec063237e519532feb0470c0881a1793ee78fd42",
+          "format": "tar.gz",
+          "size": 6656897
+        },
+        "windows-amd64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_windows_x86_64.zip",
+          "sha256": "a76fe17339fd387c20addc09060f07c240e4b20a9f55fee4ad7c86a251c0741e",
+          "format": "zip",
+          "size": 7576049,
+          "bins": [
+            {
+              "name": "lazygit",
+              "path": "lazygit.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/jesseduffield/lazygit/releases/download/v0.66.3/lazygit_0.66.3_windows_arm64.zip",
+          "sha256": "c8b3b7141387f9c317b098147cf674166154a98dcad3fcd322b07c882ba1eed4",
+          "format": "zip",
+          "size": 6762773,
+          "bins": [
+            {
+              "name": "lazygit",
+              "path": "lazygit.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

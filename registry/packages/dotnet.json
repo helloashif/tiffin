@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "name": "dotnet",
+  "type": "runtime",
+  "description": "The .NET SDK: C#, F#, ASP.NET Core and the dotnet tool",
+  "homepage": "https://dotnet.microsoft.com",
+  "line": "major",
+  "bins": [
+    {
+      "name": "dotnet",
+      "path": "dotnet"
+    }
+  ],
+  "versions": [
+    {
+      "version": "11.0.101",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-osx-x64.tar.gz",
+          "sha256": "e46906134bc066ddc2a4633ef337e46a73d8c4254d6e48a7d04f564efe9ef8b9",
+          "format": "tar.gz",
+          "size": 210524664
+        },
+        "darwin-arm64": {
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-osx-arm64.tar.gz",
+          "sha256": "16e112174b7fb592eee2d0acd1c1cc9191ff4f365fc1b16fb6c2f55ea82de041",
+          "format": "tar.gz",
+          "size": 201069458
+        },
+        "linux-amd64": {
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-linux-x64.tar.gz",
+          "sha256": "1cd08a89c9ec94222d3f2fdcc20afa744e1350c3d1f05f491eb294b3a6ccaef4",
+          "format": "tar.gz",
+          "size": 211478232
+        },
+        "linux-arm64": {
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-linux-arm64.tar.gz",
+          "sha256": "494a1a10199b0830bdad25655e14cffcb173b324571e3651498a50a2d91eb690",
+          "format": "tar.gz",
+          "size": 203538561
+        },
+        "windows-amd64": {
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-win-x64.zip",
+          "sha256": "de706aea182b1552e652f6e8827ccf0b8d6ee3e6ab52f924df6b2aebc34286e2",
+          "format": "zip",
+          "size": 337986752,
+          "bins": [
+            {
+              "name": "dotnet",
+              "path": "dotnet.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-win-arm64.zip",
+          "sha256": "526d4888adc79ab826de0de9eb351891ac0d0f6b6cd452ef9adcb358481dad29",
+          "format": "zip",
+          "size": 326079495,
+          "bins": [
+            {
+              "name": "dotnet",
+              "path": "dotnet.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "10.0.405",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-osx-x64.tar.gz",
+          "sha256": "760e29533f567fcf68635b7dcfb3518d268e2e1465986a50ce0a8f0a05a68610",
+          "format": "tar.gz",
+          "size": 241733781
+        },
+        "darwin-arm64": {
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-osx-arm64.tar.gz",
+          "sha256": "e9a9245d260d7d1b988906d5758749454d2b1448fd3cabee219cf753eedcec32",
+          "format": "tar.gz",
+          "size": 233688102
+        },
+        "linux-amd64": {
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-linux-x64.tar.gz",
+          "sha256": "503f51433c556f1e9c7dacfd2f30d0c77fa4a4d0d9fb0d80859255a15f7fd56f",
+          "format": "tar.gz",
+          "size": 243163691
+        },
+        "linux-arm64": {
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-linux-arm64.tar.gz",
+          "sha256": "3b0d8c79e3d1344218bc998a5e6bef2024a6d033826d246911a23d810097af69",
+          "format": "tar.gz",
+          "size": 235455556
+        },
+        "windows-amd64": {
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-win-x64.zip",
+          "sha256": "d88229e853e254122027af63a802d62bbc70e3e83779b1a7adfebb00def9c794",
+          "format": "zip",
+          "size": 303609984,
+          "bins": [
+            {
+              "name": "dotnet",
+              "path": "dotnet.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-win-arm64.zip",
+          "sha256": "bd6299210afa1a9147ae8c06b4f26e0abde0b86f9dda5810aecab24a7f6ac990",
+          "format": "zip",
+          "size": 293823643,
+          "bins": [
+            {
+              "name": "dotnet",
+              "path": "dotnet.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
