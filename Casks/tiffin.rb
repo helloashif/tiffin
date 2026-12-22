@@ -1,6 +1,6 @@
 cask "tiffin" do
-  version "0.3.12"
-  sha256 "efea1224c4a935905c53b8212ea50245e60bdfd64fadbc42c5f1e3cdff1af4f4"
+  version "0.3.13"
+  sha256 "513b4ead99486e1f82fb1cb0ee4059624fd3279eb4feada0b8d5ba7b0fa9b159"
 
   url "https://github.com/helloashif/tiffin/releases/download/v#{version}/Tiffin-#{version}.dmg"
   name "Tiffin"
