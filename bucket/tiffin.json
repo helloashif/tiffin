@@ -1,5 +1,5 @@
 {
-    "version": "0.3.12",
+    "version": "0.3.13",
     "description": "All-in-one local development environment. Install runtimes, services and tools per project, and serve your sites at https://<name>.test.",
     "homepage": "https://github.com/helloashif/tiffin",
     "license": "MIT",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/helloashif/tiffin/releases/download/v0.3.12/tiffin_0.3.12_windows_amd64.zip",
-            "hash": "6b9512e7c34dffea3842ef025f410425aebfe44b9c673a2ee96953ea38950d24"
+            "url": "https://github.com/helloashif/tiffin/releases/download/v0.3.13/tiffin_0.3.13_windows_amd64.zip",
+            "hash": "b8846adebca00c94efe10735441f72afe2fc47deaeb99f2cb4c20f2e869b7523"
         },
         "arm64": {
-            "url": "https://github.com/helloashif/tiffin/releases/download/v0.3.12/tiffin_0.3.12_windows_arm64.zip",
-            "hash": "10d33244218422db91278604fb7ec009007ebfaaffc77a25a8ad92ad53060f1a"
+            "url": "https://github.com/helloashif/tiffin/releases/download/v0.3.13/tiffin_0.3.13_windows_arm64.zip",
+            "hash": "2a91c2397bcaa02c45f94a3748632f0e2a070a062e903d9f8b9e0a0673cac8ec"
         }
     },
     "bin": "tiffin.exe",
