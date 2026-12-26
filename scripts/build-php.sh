@@ -73,6 +73,7 @@ if [[ "$v" == 8.6.* ]]; then
 	# it); these have upstream's fixes. Go back to releases once there are.
 	XDEBUG_VERSION=3.6.0alpha1
 	IGBINARY_COMMIT=2b1f5d62e3037b07c2a46499ac32091cdb41fb40
+	MEMCACHED_COMMIT=f9c47538335df2040a0c2fc2a838ca65e59084fa
 	MSGPACK_COMMIT=4a6890850a9065f9a211951df4fc39c5a4c498ab
 	XLSWRITER_VERSION=3.0.0 # patched below
 	SPC_VERSION=3.0.1
@@ -94,8 +95,19 @@ show_failure() {
 		[[ -r "$log" ]] || continue
 		echo "=== errors in $log" >&2
 		grep -nE -A 6 '(error|Error):|Undefined symbols|undefined reference|duplicate symbol|multiple definition|cannot find -l|library not found|\*\*\* ' "$log" | cut -c 1-400 | tail -n 150 >&2 || true
+		echo "=== /usr/local in $log" >&2
+		grep -oE -- '(-I|-isystem |-L)/usr/local[^ "]*' "$log" | sort | uniq -c >&2 || true
 		echo "=== end of $log" >&2
 		tail -n 60 "$log" | cut -c 1-400 >&2 || true
+	done
+}
+# What was built, to look into: the machine is gone after the job. Not the
+# shell log: it may hold the job's token, which GitHub hides only in its own.
+keep_failed() {
+	local f
+	mkdir -p "$out/failed"
+	for f in "${root:-$work/buildroot}/bin/php" "$work"/ext/*.so "$work/source/php-src/Makefile"; do
+		[[ ! -f "$f" ]] || cp "$f" "$out/failed/" || true
 	done
 }
 cleanup() {
@@ -104,7 +116,7 @@ cleanup() {
 	if [[ "$os" == linux ]] && [[ -d "$work/spc/buildroot" ]]; then
 		docker run --rm -v "$work/spc:/w" --entrypoint chown "cwcc-spc-gnu-$arch-v6" -R "$(id -u):$(id -g)" /w >/dev/null 2>&1 || true
 	fi
-	[[ "$status" -eq 0 ]] || show_failure
+	[[ "$status" -eq 0 ]] || { show_failure; keep_failed; }
 	rm -rf "$work"
 }
 trap cleanup EXIT
@@ -132,6 +144,7 @@ download-options:
   custom-url:
     - "ext-xdebug:https://github.com/xdebug/xdebug/archive/refs/tags/$XDEBUG_VERSION.tar.gz"
     - "ext-igbinary:https://github.com/igbinary/igbinary/archive/$IGBINARY_COMMIT.tar.gz"
+    - "ext-memcached:https://github.com/php-memcached-dev/php-memcached/archive/$MEMCACHED_COMMIT.tar.gz"
     - "ext-msgpack:https://github.com/msgpack/msgpack-php/archive/$MSGPACK_COMMIT.tar.gz"
     - "ext-pcov:https://pecl.php.net/get/pcov-$PCOV_VERSION.tgz"
     - "ext-mongodb:https://pecl.php.net/get/mongodb-$MONGODB_VERSION.tgz"
@@ -180,6 +193,13 @@ else
 	chmod +x spc
 	# Shared extensions need glibc, not version 3's default static musl.
 	if [[ -n "$spc3" && "$os" == linux ]]; then export SPC_TARGET=native-native-gnu.2.17; fi
+	# Homebrew on Intel Macs is in /usr/local, where the compiler looks by
+	# itself: curl was compiled with its older OpenSSL's headers, then did
+	# not link with ours. Only on GitHub's throwaway machines.
+	if [[ -n "$spc3" && "$os-$arch" == macos-x86_64 && -n "${GITHUB_ACTIONS:-}" ]]; then
+		for f in $(brew list --formula | grep -E '^openssl(@|$)' || true); do brew unlink "$f"; done
+		[[ ! -e /usr/local/include/openssl ]] || { echo "/usr/local/include/openssl is still there:" >&2; ls -ld /usr/local/include/openssl >&2; exit 1; }
+	fi
 	./spc doctor --auto-fix
 	./spc craft
 	root="$work/buildroot"

@@ -91,6 +91,14 @@ jobs:
           # token, 60 requests an hour, which one build uses up.
           GITHUB_TOKEN: ${{ github.token }}
         run: scripts/build-php.sh "$VERSION" dist
+      - name: keep what a failed build made
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: failed-${{ matrix.version }}-${{ matrix.os }}
+          path: dist/failed
+          if-no-files-found: ignore
+          retention-days: 3
       - name: publish
         if: steps.have.outputs.skip != 'true'
         env:
