@@ -45,6 +45,9 @@ MONGODB_VERSION=2.5.4
 # prebuilt headers first, so both must be the same brotli: 0.21.0 has 1.2.0,
 # as the prebuilt one is. Its master (static-php-cli's default) has 1.2.1.
 BROTLI_VERSION=0.21.0
+# static-php-cli takes event from Bitbucket, which no longer has it (410
+# since 2026-12); PECL has the same version.
+EVENT_VERSION=3.1.4
 
 # static-php-cli's spc, pinned, checked against the SHA-256 GitHub recorded;
 # on Linux its source (for the glibc image), checked against ours.
@@ -57,6 +60,23 @@ Darwin-x86_64) os=macos arch=x86_64 spc_sha=e8b798048f62ca4960764196543b60ae703f
 Darwin-arm64) os=macos arch=aarch64 spc_sha=acf2f25d56d0cbf8e65aa82e5054fef555f7be7c5c38046c6e0819f266d83225 ;;
 *) echo "unsupported machine: $(uname -s) $(uname -m)" >&2; exit 2 ;;
 esac
+# PHP 8.6 needs static-php-cli 3 (ADR 0185): its own Zig toolchain links
+# with glibc 2.17, so no Docker image; brotli uses the shared library, so no
+# pin. Swoole does not support 8.6 yet. Older series stay on 2.8.5.
+spc3=
+if [[ "$v" == 8.6.* ]]; then
+	spc3=1
+	SHARED="xdebug pcov"
+	MONGODB_VERSION=2.6.0
+	EVENT_VERSION=4.0.2 # supports 8.6
+	SPC_VERSION=3.0.1
+	case "$os-$arch" in
+	linux-x86_64) spc_sha=5997fa626bd625b48e677fce87e5be64183b53f3ac8cb3445c8fa187a47dbdc0 ;;
+	linux-aarch64) spc_sha=9f1b71dcc4c9e163e61af52b55a2872403cc7d011426a7e3269ec8212c4fad25 ;;
+	macos-x86_64) spc_sha=172cc20a4d24cb6a838d353394d8d514f278bf4a337e67692f10abb2f4bc04f2 ;;
+	macos-aarch64) spc_sha=a69cdcfa0386dcc95e1899a9dcc35af5cb50ee520fc522f36886214efbdf4a47 ;;
+	esac
+fi
 sha256() { if command -v sha256sum >/dev/null; then sha256sum "$1" | cut -d' ' -f1; else shasum -a 256 "$1" | cut -d' ' -f1; fi; }
 
 work="$(mktemp -d)"
@@ -84,7 +104,26 @@ cleanup() {
 trap cleanup EXIT
 cd "$work"
 
-cat >craft.yml <<CRAFT
+if [[ -n "$spc3" ]]; then
+	cat >craft.yml <<CRAFT
+php-version: "$v"
+extensions: "$EXTENSIONS"
+shared-extensions:
+$(for e in $SHARED; do echo "  - $e"; done)
+sapi:
+  - cli
+  - fpm
+download-options:
+  parallel: 4
+  prefer-binary: true
+  custom-url:
+    - "ext-xdebug:https://pecl.php.net/get/xdebug-$XDEBUG_VERSION.tgz"
+    - "ext-pcov:https://pecl.php.net/get/pcov-$PCOV_VERSION.tgz"
+    - "ext-mongodb:https://pecl.php.net/get/mongodb-$MONGODB_VERSION.tgz"
+    - "ext-event:https://pecl.php.net/get/event-$EVENT_VERSION.tgz"
+CRAFT
+else
+	cat >craft.yml <<CRAFT
 php-version: "${v%.*}"
 extensions: "$EXTENSIONS"
 shared-extensions:
@@ -99,9 +138,11 @@ download-options:
     - "pcov:https://pecl.php.net/get/pcov-$PCOV_VERSION.tgz"
     - "mongodb:https://pecl.php.net/get/mongodb-$MONGODB_VERSION.tgz"
     - "ext-brotli:https://pecl.php.net/get/brotli-$BROTLI_VERSION.tgz"
+    - "ext-event:https://pecl.php.net/get/event-$EVENT_VERSION.tgz"
 CRAFT
+fi
 
-if [[ "$os" == linux ]]; then
+if [[ "$os" == linux && -z "$spc3" ]]; then
 	curl -fsSL --retry 3 -o spc-src.tar.gz "https://github.com/crazywhalecc/static-php-cli/archive/refs/tags/$SPC_VERSION.tar.gz"
 	[[ "$(sha256 spc-src.tar.gz)" == "$SPC_SRC_SHA" ]] || { echo "spc source does not match its SHA-256" >&2; exit 1; }
 	mkdir spc && tar -xzf spc-src.tar.gz -C spc --strip-components 1
@@ -120,6 +161,8 @@ else
 	[[ "$(sha256 spc.tar.gz)" == "$spc_sha" ]] || { echo "spc download does not match its SHA-256" >&2; exit 1; }
 	tar -xzf spc.tar.gz
 	chmod +x spc
+	# Shared extensions need glibc, not version 3's default static musl.
+	if [[ -n "$spc3" && "$os" == linux ]]; then export SPC_TARGET=native-native-gnu.2.17; fi
 	./spc doctor --auto-fix
 	./spc craft
 	root="$work/buildroot"
@@ -162,11 +205,13 @@ noise="$("$php" -n -d display_errors=stderr -d display_startup_errors=1 -r '' 2>
 got="$("$php" -n -d "zend_extension=$work/ext/xdebug.so" -r 'echo phpversion("xdebug");')"
 [[ "$got" == "$XDEBUG_VERSION" ]] || { echo "built Xdebug $got, wanted $XDEBUG_VERSION" >&2; exit 1; }
 "$php" -n -d "extension=$work/ext/pcov.so" -r 'exit(extension_loaded("pcov") && function_exists("pcov\\start") ? 0 : 1);' || { echo "pcov.so does not load" >&2; exit 1; }
-"$php" -n -d "extension=$work/ext/swoole.so" -r 'exit(extension_loaded("swoole") && class_exists("Swoole\\Server") ? 0 : 1);' || { echo "swoole.so does not load" >&2; exit 1; }
+[[ " $SHARED " != *" swoole "* ]] || "$php" -n -d "extension=$work/ext/swoole.so" -r 'exit(extension_loaded("swoole") && class_exists("Swoole\\Server") ? 0 : 1);' || { echo "swoole.so does not load" >&2; exit 1; }
 got="$("$php" -n -r 'echo phpversion("mongodb");')"
 [[ "$got" == "$MONGODB_VERSION" ]] || { echo "built mongodb $got, wanted $MONGODB_VERSION" >&2; exit 1; }
 got="$("$php" -n -r 'echo phpversion("brotli");')"
-[[ "$got" == "$BROTLI_VERSION" ]] || { echo "built brotli $got, wanted $BROTLI_VERSION" >&2; exit 1; }
+[[ -n "$spc3" || "$got" == "$BROTLI_VERSION" ]] || { echo "built brotli $got, wanted $BROTLI_VERSION" >&2; exit 1; }
+got="$("$php" -n -r 'echo phpversion("event");')"
+[[ "$got" == "$EVENT_VERSION" ]] || { echo "built event $got, wanted $EVENT_VERSION" >&2; exit 1; }
 if [[ "$os" == linux ]]; then
 	# Linked with glibc and the C++ runtime only (ICU is C++; every glibc
 	# system has it), no newer than CentOS 7's (glibc 2.17, GLIBCXX
@@ -220,7 +265,7 @@ mkdir -p "$name/licenses" "$name/ext"
 cp "$php" "$fpm" "$name/"
 cp "$work"/ext/*.so "$name/ext/"
 # The binaries are shipped with every licence they include.
-if [[ "$os" == linux ]]; then
+if [[ "$os" == linux && -z "$spc3" ]]; then
 	(cd spc && bin/spc-gnu-docker dump-license --for-extensions="$EXTENSIONS,${SHARED// /,}" --dump-dir=/app/dist/licenses)
 	cp -R spc/dist/licenses/. "$name/licenses/"
 else

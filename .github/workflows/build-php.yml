@@ -42,7 +42,8 @@ jobs:
         run: |
           set -euo pipefail
           if [ -z "$WANT" ]; then
-            # The minors static-php-cli's pinned version (build-php.sh) supports.
+            # The minors known to build. 8.6 (static-php-cli 3, see
+            # build-php.sh) only when asked for, until a build has passed.
             WANT="$(curl -fsSL "https://www.php.net/releases/active.php" | jq -r '."8" | to_entries[] | select(.key | IN("8.2", "8.3", "8.4", "8.5")) | .value.version')"
           fi
           todo="[]"
@@ -99,7 +100,7 @@ jobs:
         run: |
           set -euo pipefail
           notes="$(printf '%s\n\n%s' \
-            "Static PHP $VERSION (CLI and FPM) for Linux and macOS, built with static-php-cli and checked (every extension loads, PDO SQLite works, php-fpm answers a FastCGI request, nothing dynamically linked but the system's own libraries: glibc 2.17 or newer on Linux). Xdebug, pcov and Swoole are in ext/, loaded only when asked." \
+            "Static PHP $VERSION (CLI and FPM) for Linux and macOS, built with static-php-cli and checked (every extension loads, PDO SQLite works, php-fpm answers a FastCGI request, nothing dynamically linked but the system's own libraries: glibc 2.17 or newer on Linux). Xdebug, pcov and, up to PHP 8.5, Swoole are in ext/, loaded only when asked." \
             "Built by $RUN_URL with scripts/build-php.sh. Licences of everything inside are in licenses/ in each archive.")"
           # --latest=false: "latest" is the Tiffin app's own release, which
           # its updates and the apt source follow (ADR 0185). The four jobs
