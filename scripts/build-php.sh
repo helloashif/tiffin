@@ -56,11 +56,25 @@ esac
 sha256() { if command -v sha256sum >/dev/null; then sha256sum "$1" | cut -d' ' -f1; else shasum -a 256 "$1" | cut -d' ' -f1; fi; }
 
 work="$(mktemp -d)"
+# spc shows only that make failed; the compiler's message is in its shell
+# log, which goes with $work. Show the errors and the end of it.
+show_failure() {
+	local log
+	for log in "$work/log/spc.shell.log" "$work/spc/log/spc.shell.log"; do
+		[[ -r "$log" ]] || continue
+		echo "=== errors in $log" >&2
+		grep -nE -A 6 '(error|Error):|Undefined symbols|undefined reference|duplicate symbol|multiple definition|cannot find -l|library not found|\*\*\* ' "$log" | cut -c 1-400 | tail -n 150 >&2 || true
+		echo "=== end of $log" >&2
+		tail -n 60 "$log" | cut -c 1-400 >&2 || true
+	done
+}
 cleanup() {
+	local status=$?
 	# The Linux build's container writes as root: hand its files back first.
 	if [[ "$os" == linux ]] && [[ -d "$work/spc/buildroot" ]]; then
 		docker run --rm -v "$work/spc:/w" --entrypoint chown "cwcc-spc-gnu-$arch-v6" -R "$(id -u):$(id -g)" /w >/dev/null 2>&1 || true
 	fi
+	[[ "$status" -eq 0 ]] || show_failure
 	rm -rf "$work"
 }
 trap cleanup EXIT
