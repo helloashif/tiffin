@@ -192,7 +192,18 @@ else
 	tar -xzf spc.tar.gz
 	chmod +x spc
 	# Shared extensions need glibc, not version 3's default static musl.
-	if [[ -n "$spc3" && "$os" == linux ]]; then export SPC_TARGET=native-native-gnu.2.17; fi
+	if [[ -n "$spc3" && "$os" == linux ]]; then
+		export SPC_TARGET=native-native-gnu.2.17
+		# PHP 8.6 takes a declaration in the headers as proof of this function,
+		# and Zig's headers declare it for every glibc: it came with 2.35. PHP
+		# then uses epoll_wait.
+		export ac_cv_have_decl_epoll_pwait2=no
+	fi
+	# The full PHP is linked with unused code removed on a Mac: 1440 functions
+	# that only extensions loaded later call, such as Xdebug, were gone.
+	if [[ -n "$spc3" && "$os" == macos ]]; then
+		export SPC_CMD_VAR_PHP_MAKE_EXTRA_LDFLAGS="-Wl,-export_dynamic"
+	fi
 	# Homebrew on Intel Macs is in /usr/local, where the compiler looks by
 	# itself: curl was compiled with its older OpenSSL's headers, then did
 	# not link with ours. Only on GitHub's throwaway machines.
