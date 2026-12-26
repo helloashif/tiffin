@@ -1,0 +1,74 @@
+name: build-valkey-macos
+
+# Builds Valkey for macOS (there is no upstream build) and publishes it as
+# a release of this repo, tagged valkey-<version>; Tiffin's registry
+# update job then lists it (ADR 0038). Builds the versions in this repo's
+# packages/valkey.json (the published manifest) that have no macOS build
+# and no release yet, or the versions given. Runs here, in the public
+# registry repo, so its macOS runner costs nothing; it publishes with this
+# repo's own token.
+#
+# Master copy: tiffin-desktop's build/registry-repo, copied here by its
+# scripts/publish-build-recipes.sh, so edit it there.
+
+on:
+  workflow_dispatch:
+    inputs:
+      versions:
+        description: "Valkey versions to build, space-separated (default: those valkey.json lacks for macOS)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "30 4 * * 1" # Mondays, after the daily registry update has run
+
+permissions:
+  contents: write # releases of this repo
+
+concurrency:
+  group: build-valkey-macos
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: macos-latest # arm64; x86_64 is cross-compiled and run under Rosetta
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: versions to build
+        id: todo
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WANT: ${{ inputs.versions }}
+        run: |
+          if [ -z "$WANT" ]; then
+            # The published registry (GitHub Pages); this branch has no packages/.
+            curl -fsSL -o "$RUNNER_TEMP/valkey.json" https://helloashif.github.io/tiffin/registry/packages/valkey.json
+            WANT="$(jq -r '.versions[] | select(.assets["darwin-arm64"] == null) | .version' "$RUNNER_TEMP/valkey.json")"
+          fi
+          todo=""
+          for v in $WANT; do
+            if ! [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then echo "::error::not a version: $v"; exit 1; fi
+            if gh release view "valkey-$v" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+              echo "valkey $v: already published"
+            else
+              todo="$todo $v"
+            fi
+          done
+          echo "versions=$todo" >> "$GITHUB_OUTPUT"
+          echo "to build:${todo:- nothing}"
+      - name: build, check and publish
+        if: steps.todo.outputs.versions != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSIONS: ${{ steps.todo.outputs.versions }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          for v in $VERSIONS; do
+            scripts/build-valkey-macos.sh "$v" dist
+            sha="$(cat "dist/valkey-$v-source.sha256")"
+            notes="$(printf '%s\n\n%s' \
+              "Valkey $v for macOS, one universal binary (arm64 and x86_64) each for valkey-server and valkey-cli: TLS off, libc malloc, ad-hoc signed, links only libSystem, macOS 12 or newer." \
+              "Built by $RUN_URL from https://github.com/valkey-io/valkey/archive/refs/tags/$v.tar.gz (sha256 $sha) with scripts/build-valkey-macos.sh. Valkey is BSD-3-Clause; see LICENSE in the archive.")"
+            gh release create "valkey-$v" "dist/valkey-$v-macos-universal.tar.gz" -R "$GITHUB_REPOSITORY" --latest=false \
+              --title "Valkey $v for macOS" --notes "$notes"
+          done

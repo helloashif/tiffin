@@ -1,0 +1,109 @@
+name: build-php
+
+# Builds static PHP (CLI and FPM) for Linux and macOS, amd64 and arm64,
+# with static-php-cli, with Xdebug, pcov and Swoole beside it as shared
+# extensions (ADR 0084; on Linux linked with glibc 2.17 in Docker so they
+# can load), checks each build and publishes it as a release
+# php-<version> of this repo; Tiffin's registry lists them (ADR 0039).
+# The newest patch of each supported minor that has no release yet, or
+# the versions given.
+#
+# Master copy: tiffin-desktop's build/registry-repo, copied here by its
+# scripts/publish-build-recipes.sh, so edit it there.
+
+on:
+  workflow_dispatch:
+    inputs:
+      versions:
+        description: "PHP versions to build, space-separated (default: the newest patch of each supported minor not released yet)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "17 5 * * 2" # Tuesdays
+
+permissions:
+  contents: write # releases of this repo
+
+concurrency:
+  group: build-php
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      versions: ${{ steps.plan.outputs.versions }}
+    steps:
+      - name: versions to build
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WANT: ${{ inputs.versions }}
+        run: |
+          set -euo pipefail
+          if [ -z "$WANT" ]; then
+            # The minors static-php-cli's pinned version (build-php.sh) supports.
+            WANT="$(curl -fsSL "https://www.php.net/releases/active.php" | jq -r '."8" | to_entries[] | select(.key | IN("8.2", "8.3", "8.4", "8.5")) | .value.version')"
+          fi
+          todo="[]"
+          for v in $WANT; do
+            if ! [[ "$v" =~ ^8\.[0-9]+\.[0-9]+$ ]]; then echo "::error::not a PHP 8 version: $v"; exit 1; fi
+            n=0
+            if gh release view "php-$v" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets | length' >/tmp/n 2>/dev/null; then n="$(cat /tmp/n)"; fi
+            if [ "$n" -ge 4 ]; then echo "php $v: all four builds published"; continue; fi
+            todo="$(jq -c --arg v "$v" '. + [$v]' <<<"$todo")"
+          done
+          echo "versions=$todo" >> "$GITHUB_OUTPUT"
+          echo "to build: $todo"
+
+  build:
+    needs: plan
+    if: needs.plan.outputs.versions != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        version: ${{ fromJSON(needs.plan.outputs.versions) }}
+        os: [ubuntu-24.04, ubuntu-24.04-arm, macos-15, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 150 # Linux builds static-php-cli's CentOS 7 image first
+    steps:
+      - uses: actions/checkout@v4
+      - name: already published?
+        id: have
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ matrix.version }}
+        run: |
+          # A published build never changes (the registry lists its hash).
+          case "$RUNNER_OS-$RUNNER_ARCH" in
+            Linux-X64) suffix=linux-x86_64 ;; Linux-ARM64) suffix=linux-aarch64 ;;
+            macOS-X64) suffix=macos-x86_64 ;; macOS-ARM64) suffix=macos-aarch64 ;;
+          esac
+          if gh release view "php-$VERSION" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' 2>/dev/null | grep -qx "php-$VERSION-$suffix.tar.gz"; then
+            echo "php $VERSION ($suffix): published already"; echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: build and check
+        if: steps.have.outputs.skip != 'true'
+        env:
+          VERSION: ${{ matrix.version }}
+          # static-php-cli asks GitHub's API where sources are: without a
+          # token, 60 requests an hour, which one build uses up.
+          GITHUB_TOKEN: ${{ github.token }}
+        run: scripts/build-php.sh "$VERSION" dist
+      - name: publish
+        if: steps.have.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ matrix.version }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          notes="$(printf '%s\n\n%s' \
+            "Static PHP $VERSION (CLI and FPM) for Linux and macOS, built with static-php-cli and checked (every extension loads, PDO SQLite works, php-fpm answers a FastCGI request, nothing dynamically linked but the system's own libraries: glibc 2.17 or newer on Linux). Xdebug, pcov and Swoole are in ext/, loaded only when asked." \
+            "Built by $RUN_URL with scripts/build-php.sh. Licences of everything inside are in licenses/ in each archive.")"
+          # --latest=false: "latest" is the Tiffin app's own release, which
+          # its updates and the apt source follow (ADR 0185). The four jobs
+          # race to create it: losing is fine once the release is there.
+          have() { gh release view "php-$VERSION" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; }
+          have || gh release create "php-$VERSION" -R "$GITHUB_REPOSITORY" --latest=false --title "PHP $VERSION" --notes "$notes" || { sleep 5; have; }
+          gh release upload "php-$VERSION" dist/php-"$VERSION"-*.tar.gz -R "$GITHUB_REPOSITORY"
