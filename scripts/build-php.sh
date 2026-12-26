@@ -69,6 +69,12 @@ if [[ "$v" == 8.6.* ]]; then
 	SHARED="xdebug pcov"
 	MONGODB_VERSION=2.6.0
 	EVENT_VERSION=4.0.2 # supports 8.6
+	# Their newest releases do not compile with 8.6 (or, Xdebug, refuse
+	# it); these have upstream's fixes. Go back to releases once there are.
+	XDEBUG_VERSION=3.6.0alpha1
+	IGBINARY_COMMIT=2b1f5d62e3037b07c2a46499ac32091cdb41fb40
+	MSGPACK_COMMIT=4a6890850a9065f9a211951df4fc39c5a4c498ab
+	XLSWRITER_VERSION=3.0.0 # patched below
 	SPC_VERSION=3.0.1
 	case "$os-$arch" in
 	linux-x86_64) spc_sha=5997fa626bd625b48e677fce87e5be64183b53f3ac8cb3445c8fa187a47dbdc0 ;;
@@ -105,6 +111,13 @@ trap cleanup EXIT
 cd "$work"
 
 if [[ -n "$spc3" ]]; then
+	# php_idate() returns its value through a pointer since 8.6: upstream's
+	# fix (895ae9c8cf), which is in no release; its GitHub archive lacks the
+	# bundled libexpat, PECL's has it.
+	mkdir xlswriter
+	curl -fsSL --retry 3 "https://pecl.php.net/get/xlswriter-$XLSWRITER_VERSION.tgz" | tar -xzf - -C xlswriter --strip-components 1 "xlswriter-$XLSWRITER_VERSION"
+	perl -pi -e 's/int (\w+)\s*= php_idate\(\x27(\w)\x27, timestamp, 0\);/int $1; php_idate(\x27$2\x27, timestamp, 0, &$1);/' xlswriter/kernel/common.c
+	[[ "$(grep -c 'timestamp, 0, &' xlswriter/kernel/common.c)" == 6 ]] || { echo "xlswriter: the 8.6 patch does not apply" >&2; exit 1; }
 	cat >craft.yml <<CRAFT
 php-version: "$v"
 extensions: "$EXTENSIONS"
@@ -117,10 +130,14 @@ download-options:
   parallel: 4
   prefer-binary: true
   custom-url:
-    - "ext-xdebug:https://pecl.php.net/get/xdebug-$XDEBUG_VERSION.tgz"
+    - "ext-xdebug:https://github.com/xdebug/xdebug/archive/refs/tags/$XDEBUG_VERSION.tar.gz"
+    - "ext-igbinary:https://github.com/igbinary/igbinary/archive/$IGBINARY_COMMIT.tar.gz"
+    - "ext-msgpack:https://github.com/msgpack/msgpack-php/archive/$MSGPACK_COMMIT.tar.gz"
     - "ext-pcov:https://pecl.php.net/get/pcov-$PCOV_VERSION.tgz"
     - "ext-mongodb:https://pecl.php.net/get/mongodb-$MONGODB_VERSION.tgz"
     - "ext-event:https://pecl.php.net/get/event-$EVENT_VERSION.tgz"
+  custom-local:
+    - "ext-xlswriter:$work/xlswriter"
 CRAFT
 else
 	cat >craft.yml <<CRAFT
@@ -195,6 +212,9 @@ done
 # Built with their libraries, not only named: sodium encrypts, and readline
 # is libedit's (GNU readline may not be shipped, see above).
 "$php" -n -r '$k = sodium_crypto_secretbox_keygen(); $n = random_bytes(SODIUM_CRYPTO_SECRETBOX_NONCEBYTES); exit(sodium_crypto_secretbox_open(sodium_crypto_secretbox("ok", $n, $k), $n, $k) === "ok" ? 0 : 1);' || { echo "sodium does not work" >&2; exit 1; }
+# Patched or from an unreleased commit for 8.6: they do their work, too.
+"$php" -n -r 'class A { public $x = [1, "a"]; } $a = new A; exit(igbinary_unserialize(igbinary_serialize($a)) == $a && msgpack_unpack(msgpack_pack($a)) == $a ? 0 : 1);' || { echo "igbinary or msgpack does not work" >&2; exit 1; }
+"$php" -n -d date.timezone=UTC -r '(new Vtiful\Kernel\Excel(["path" => $argv[1]]))->fileName("t.xlsx")->header(["d"])->insertDate(1, 0, 1700000000)->output(); $z = new ZipArchive; exit($z->open("$argv[1]/t.xlsx") === true && str_contains($z->getFromName("xl/worksheets/sheet1.xml"), "<v>45244.92") ? 0 : 1);' "$work" || { echo "xlswriter does not write a date" >&2; exit 1; }
 "$php" -n -r 'exit(READLINE_LIB === "libedit" ? 0 : 1);' || { echo "readline is not built with libedit" >&2; exit 1; }
 # Nothing complains at start: every command and request would show it.
 noise="$("$php" -n -d display_errors=stderr -d display_startup_errors=1 -r '' 2>&1)"
