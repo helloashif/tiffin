@@ -41,6 +41,10 @@ SHARED="xdebug pcov swoole"
 XDEBUG_VERSION=3.5.3
 PCOV_VERSION=1.0.12
 MONGODB_VERSION=2.5.4
+# brotli compiles its own copy of the library but finds static-php-cli's
+# prebuilt headers first, so both must be the same brotli: 0.21.0 has 1.2.0,
+# as the prebuilt one is. Its master (static-php-cli's default) has 1.2.1.
+BROTLI_VERSION=0.21.0
 
 # static-php-cli's spc, pinned, checked against the SHA-256 GitHub recorded;
 # on Linux its source (for the glibc image), checked against ours.
@@ -94,6 +98,7 @@ download-options:
     - "xdebug:https://pecl.php.net/get/xdebug-$XDEBUG_VERSION.tgz"
     - "pcov:https://pecl.php.net/get/pcov-$PCOV_VERSION.tgz"
     - "mongodb:https://pecl.php.net/get/mongodb-$MONGODB_VERSION.tgz"
+    - "ext-brotli:https://pecl.php.net/get/brotli-$BROTLI_VERSION.tgz"
 CRAFT
 
 if [[ "$os" == linux ]]; then
@@ -160,6 +165,8 @@ got="$("$php" -n -d "zend_extension=$work/ext/xdebug.so" -r 'echo phpversion("xd
 "$php" -n -d "extension=$work/ext/swoole.so" -r 'exit(extension_loaded("swoole") && class_exists("Swoole\\Server") ? 0 : 1);' || { echo "swoole.so does not load" >&2; exit 1; }
 got="$("$php" -n -r 'echo phpversion("mongodb");')"
 [[ "$got" == "$MONGODB_VERSION" ]] || { echo "built mongodb $got, wanted $MONGODB_VERSION" >&2; exit 1; }
+got="$("$php" -n -r 'echo phpversion("brotli");')"
+[[ "$got" == "$BROTLI_VERSION" ]] || { echo "built brotli $got, wanted $BROTLI_VERSION" >&2; exit 1; }
 if [[ "$os" == linux ]]; then
 	# Linked with glibc and the C++ runtime only (ICU is C++; every glibc
 	# system has it), no newer than CentOS 7's (glibc 2.17, GLIBCXX
