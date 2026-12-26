@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "name": "silo",
+  "type": "service",
+  "description": "Silo, the maintained fork of MinIO: S3-compatible object storage (AGPL-3.0); also answers to minio",
+  "homepage": "https://github.com/pgsty/minio",
+  "bins": [
+    {
+      "name": "silo",
+      "path": "silo"
+    },
+    {
+      "name": "minio",
+      "path": "silo"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2026.12.26",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-26T00-00-00Z/silo_20261226000000.0.0_darwin_amd64.tar.gz",
+          "sha256": "577e73fbf2cdfa741b2ac81662d801c61061f66435a66ea0e80f9cf1137bffaf",
+          "format": "tar.gz",
+          "size": 40632718,
+          "bins": [
+            {
+              "name": "silo",
+              "path": "silo"
+            },
+            {
+              "name": "minio",
+              "path": "silo"
+            }
+          ]
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-26T00-00-00Z/silo_20261226000000.0.0_darwin_arm64.tar.gz",
+          "sha256": "cd1928de760fa23423731edf46b090b3264f686ad04d6c6e672ac8f55b7783b3",
+          "format": "tar.gz",
+          "size": 37764892,
+          "bins": [
+            {
+              "name": "silo",
+              "path": "silo"
+            },
+            {
+              "name": "minio",
+              "path": "silo"
+            }
+          ]
+        },
+        "linux-amd64": {
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-26T00-00-00Z/silo_20261226000000.0.0_linux_amd64.tar.gz",
+          "sha256": "0bafbd915303b74e4b2fe46980fb2bd3d4aa4e3320a6066600cdc69cc8be6cf1",
+          "format": "tar.gz",
+          "size": 39877040,
+          "bins": [
+            {
+              "name": "silo",
+              "path": "silo"
+            },
+            {
+              "name": "minio",
+              "path": "silo"
+            }
+          ]
+        },
+        "linux-arm64": {
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-26T00-00-00Z/silo_20261226000000.0.0_linux_arm64.tar.gz",
+          "sha256": "e2f8550f963c46a87441800627b5eb79788a5813b7122e29ed96b3c8a3a82fd4",
+          "format": "tar.gz",
+          "size": 36109080,
+          "bins": [
+            {
+              "name": "silo",
+              "path": "silo"
+            },
+            {
+              "name": "minio",
+              "path": "silo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2026.12.16",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-16T00-00-00Z/silo_20261216000000.0.0_darwin_amd64.tar.gz",
+          "sha256": "04fba7ac1b236341e28dcca564813c22814eb4fd08cbbf30cd34278492683caf",
+          "format": "tar.gz",
+          "size": 39125435,
+          "bins": [
+            {
+              "name": "silo",
+              "path": "silo"
+            },
+            {
+              "name": "minio",
+              "path": "silo"
+            }
+          ]
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-16T00-00-00Z/silo_20261216000000.0.0_darwin_arm64.tar.gz",
+          "sha256": "3da120ec87079c9477d69433aa4b8b3c610e452ac966cc0497119dcb187ba108",
+          "format": "tar.gz",
+          "size": 36316646,
+          "bins": [
+            {
+              "name": "silo",
+              "path": "silo"
+            },
+            {
+              "name": "minio",
+              "path": "silo"
+            }
+          ]
+        },
+        "linux-amd64": {
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-16T00-00-00Z/silo_20261216000000.0.0_linux_amd64.tar.gz",
+          "sha256": "48145b42e519e1e0e60335e84780b490597825ca72c9ba324dc8e90cacbf61e5",
+          "format": "tar.gz",
+          "size": 38387336,
+          "bins": [
+            {
+              "name": "silo",
+              "path": "silo"
+            },
+            {
+              "name": "minio",
+              "path": "silo"
+            }
+          ]
+        },
+        "linux-arm64": {
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-16T00-00-00Z/silo_20261216000000.0.0_linux_arm64.tar.gz",
+          "sha256": "6625d50fe1468ecbf73a7fa3a9d0450962ae4f354eb99e31aeacc90b9e6446fb",
+          "format": "tar.gz",
+          "size": 34740391,
+          "bins": [
+            {
+              "name": "silo",
+              "path": "silo"
+            },
+            {
+              "name": "minio",
+              "path": "silo"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2026.12.7",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo_20261207070000.0.0_darwin_amd64.tar.gz",
+          "sha256": "f01f56e7101556ec7dcbc13c3e51006b2eabec1951113589e648b93e68a9b590",
+          "format": "tar.gz",
+          "size": 38585600,
+          "bins": [
+            {
+              "name": "silo",
+              "path": "silo"
+            },
+            {
+              "name": "minio",
+              "path": "silo"
+            }
+          ]
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo_20261207070000.0.0_darwin_arm64.tar.gz",
+          "sha256": "2c6ed8bf65fa342ee2bb839fc96a39bbc511c708958f70bc1bdde6d28001e5d6",
+          "format": "tar.gz",
+          "size": 35822890,
+          "bins": [
+            {
+              "name": "silo",
+              "path": "silo"
+            },
+            {
+              "name": "minio",
+              "path": "silo"
+            }
+          ]
+        },
+        "linux-amd64": {
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo_20261207070000.0.0_linux_amd64.tar.gz",
+          "sha256": "8667a204e198a8f5fa08d1a006dd5016ae7a44e48307c50eb4dcb56153e5e9ed",
+          "format": "tar.gz",
+          "size": 37845120,
+          "bins": [
+            {
+              "name": "silo",
+              "path": "silo"
+            },
+            {
+              "name": "minio",
+              "path": "silo"
+            }
+          ]
+        },
+        "linux-arm64": {
+          "url": "https://github.com/pgsty/silo/releases/download/RELEASE.2026-12-07T07-00-00Z/silo_20261207070000.0.0_linux_arm64.tar.gz",
+          "sha256": "106732f4e7b746cbb44ed7f28218e36b7dc25b3c80cf1062a9a66b557163b9da",
+          "format": "tar.gz",
+          "size": 34246070,
+          "bins": [
+            {
+              "name": "silo",
+              "path": "silo"
+            },
+            {
+              "name": "minio",
+              "path": "silo"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "service": {
+    "port": 9000,
+    "data_dir": {
+      "per": "shared"
+    },
+    "run": {
+      "bin": "silo",
+      "args": [
+        "server",
+        "--address",
+        "127.0.0.1:{{port}}",
+        "--console-address",
+        "127.0.0.1:9001",
+        "--certs-dir",
+        "{{conf_dir}}/certs",
+        "{{data_dir}}"
+      ],
+      "env": {
+        "MINIO_ROOT_PASSWORD": "tiffin-secret",
+        "MINIO_ROOT_USER": "tiffin",
+        "MINIO_UPDATE": "off"
+      }
+    },
+    "health": {
+      "probe": "tcp",
+      "timeout": 60
+    },
+    "stop": {
+      "signal": "term",
+      "grace": 15,
+      "kill_safe": true
+    }
+  }
+}

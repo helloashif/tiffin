@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "name": "php-cs-fixer",
+  "type": "tool",
+  "description": "PHP CS Fixer: fix PHP code to follow coding standards; runs with your PHP",
+  "homepage": "https://cs.symfony.com",
+  "bins": [
+    {
+      "name": "php-cs-fixer",
+      "path": "php-cs-fixer.phar",
+      "via": "php"
+    }
+  ],
+  "versions": [
+    {
+      "version": "3.95.33",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.33/php-cs-fixer.phar",
+          "sha256": "b5250585d52f38ab769a53af0be737ae8723aaf67e2f195ebdbae8a086e7a5f0",
+          "format": "raw",
+          "size": 3754538
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.33/php-cs-fixer.phar",
+          "sha256": "b5250585d52f38ab769a53af0be737ae8723aaf67e2f195ebdbae8a086e7a5f0",
+          "format": "raw",
+          "size": 3754538
+        },
+        "linux-amd64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.33/php-cs-fixer.phar",
+          "sha256": "b5250585d52f38ab769a53af0be737ae8723aaf67e2f195ebdbae8a086e7a5f0",
+          "format": "raw",
+          "size": 3754538
+        },
+        "linux-arm64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.33/php-cs-fixer.phar",
+          "sha256": "b5250585d52f38ab769a53af0be737ae8723aaf67e2f195ebdbae8a086e7a5f0",
+          "format": "raw",
+          "size": 3754538
+        },
+        "windows-amd64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.33/php-cs-fixer.phar",
+          "sha256": "b5250585d52f38ab769a53af0be737ae8723aaf67e2f195ebdbae8a086e7a5f0",
+          "format": "raw",
+          "size": 3754538
+        },
+        "windows-arm64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.33/php-cs-fixer.phar",
+          "sha256": "b5250585d52f38ab769a53af0be737ae8723aaf67e2f195ebdbae8a086e7a5f0",
+          "format": "raw",
+          "size": 3754538
+        }
+      }
+    },
+    {
+      "version": "3.95.32",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.32/php-cs-fixer.phar",
+          "sha256": "5c5358423ee19cc73e436da1bf0f0171bf3ce99efd2e323fe5e312795f7763b1",
+          "format": "raw",
+          "size": 3751737
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.32/php-cs-fixer.phar",
+          "sha256": "5c5358423ee19cc73e436da1bf0f0171bf3ce99efd2e323fe5e312795f7763b1",
+          "format": "raw",
+          "size": 3751737
+        },
+        "linux-amd64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.32/php-cs-fixer.phar",
+          "sha256": "5c5358423ee19cc73e436da1bf0f0171bf3ce99efd2e323fe5e312795f7763b1",
+          "format": "raw",
+          "size": 3751737
+        },
+        "linux-arm64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.32/php-cs-fixer.phar",
+          "sha256": "5c5358423ee19cc73e436da1bf0f0171bf3ce99efd2e323fe5e312795f7763b1",
+          "format": "raw",
+          "size": 3751737
+        },
+        "windows-amd64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.32/php-cs-fixer.phar",
+          "sha256": "5c5358423ee19cc73e436da1bf0f0171bf3ce99efd2e323fe5e312795f7763b1",
+          "format": "raw",
+          "size": 3751737
+        },
+        "windows-arm64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.32/php-cs-fixer.phar",
+          "sha256": "5c5358423ee19cc73e436da1bf0f0171bf3ce99efd2e323fe5e312795f7763b1",
+          "format": "raw",
+          "size": 3751737
+        }
+      }
+    },
+    {
+      "version": "3.95.31",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.31/php-cs-fixer.phar",
+          "sha256": "4c4fb157a6adf633ef130abda3bf208c81918af941404bc169d16081fdfaea8d",
+          "format": "raw",
+          "size": 3750664
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.31/php-cs-fixer.phar",
+          "sha256": "4c4fb157a6adf633ef130abda3bf208c81918af941404bc169d16081fdfaea8d",
+          "format": "raw",
+          "size": 3750664
+        },
+        "linux-amd64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.31/php-cs-fixer.phar",
+          "sha256": "4c4fb157a6adf633ef130abda3bf208c81918af941404bc169d16081fdfaea8d",
+          "format": "raw",
+          "size": 3750664
+        },
+        "linux-arm64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.31/php-cs-fixer.phar",
+          "sha256": "4c4fb157a6adf633ef130abda3bf208c81918af941404bc169d16081fdfaea8d",
+          "format": "raw",
+          "size": 3750664
+        },
+        "windows-amd64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.31/php-cs-fixer.phar",
+          "sha256": "4c4fb157a6adf633ef130abda3bf208c81918af941404bc169d16081fdfaea8d",
+          "format": "raw",
+          "size": 3750664
+        },
+        "windows-arm64": {
+          "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/releases/download/v3.95.31/php-cs-fixer.phar",
+          "sha256": "4c4fb157a6adf633ef130abda3bf208c81918af941404bc169d16081fdfaea8d",
+          "format": "raw",
+          "size": 3750664
+        }
+      }
+    }
+  ]
+}

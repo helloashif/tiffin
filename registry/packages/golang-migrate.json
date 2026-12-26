@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "name": "golang-migrate",
+  "type": "tool",
+  "description": "golang-migrate: database migrations from the command line (migrate)",
+  "homepage": "https://github.com/golang-migrate/migrate",
+  "bins": [
+    {
+      "name": "migrate",
+      "path": "migrate"
+    }
+  ],
+  "versions": [
+    {
+      "version": "4.20.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/golang-migrate/migrate/releases/download/v4.20.1/migrate.darwin-amd64.tar.gz",
+          "sha256": "acb7c3756fbfea5ae2985eaeb5aa7769ecfdd43bd179a7240f9bebf4b45fee89",
+          "format": "tar.gz",
+          "size": 18816941
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/golang-migrate/migrate/releases/download/v4.20.1/migrate.darwin-arm64.tar.gz",
+          "sha256": "d66f87e41eb6beda9328f0ef99a34c1c51411a0663a782111fb519f3652506c2",
+          "format": "tar.gz",
+          "size": 17568938
+        },
+        "linux-amd64": {
+          "url": "https://github.com/golang-migrate/migrate/releases/download/v4.20.1/migrate.linux-amd64.tar.gz",
+          "sha256": "b1e13121d4178b7804a9fb29dca62d57b732390f7e5ae33f2cd65e9b192e1bd4",
+          "format": "tar.gz",
+          "size": 18322552
+        },
+        "linux-arm64": {
+          "url": "https://github.com/golang-migrate/migrate/releases/download/v4.20.1/migrate.linux-arm64.tar.gz",
+          "sha256": "03ea70d9ba535b68fe03602120d1856a567cd0fa2fbca3748ba8070e9d4b8f60",
+          "format": "tar.gz",
+          "size": 16611335
+        },
+        "windows-amd64": {
+          "url": "https://github.com/golang-migrate/migrate/releases/download/v4.20.1/migrate.windows-amd64.zip",
+          "sha256": "bf68e2fdd1c8efd3cac59c6cb4cddca51546c402e3fc616172329d7686875ce8",
+          "format": "zip",
+          "size": 18828629,
+          "bins": [
+            {
+              "name": "migrate",
+              "path": "migrate.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/golang-migrate/migrate/releases/download/v4.20.1/migrate.windows-arm64.zip",
+          "sha256": "7e7bf6db821e35831f4a36a57a8b64dd8f897a2a5e9d5c7921355fff3676032f",
+          "format": "zip",
+          "size": 16754518,
+          "bins": [
+            {
+              "name": "migrate",
+              "path": "migrate.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "4.19.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/golang-migrate/migrate/releases/download/v4.19.1/migrate.darwin-amd64.tar.gz",
+          "sha256": "e010d5d1792fa9b368c846f0aa297982322aa5739e784608d3cea653d297e0f4",
+          "format": "tar.gz",
+          "size": 17860807
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/golang-migrate/migrate/releases/download/v4.19.1/migrate.darwin-arm64.tar.gz",
+          "sha256": "a8cc8657afd1c2c93c78e8b77fd2275d150c29ebc1fff0e8fe0be68751503468",
+          "format": "tar.gz",
+          "size": 16667896
+        },
+        "linux-amd64": {
+          "url": "https://github.com/golang-migrate/migrate/releases/download/v4.19.1/migrate.linux-amd64.tar.gz",
+          "sha256": "2ac648fbd1b127b69ab5a7b33cf96212178f71e22379fc50573630c6f4c7ce18",
+          "format": "tar.gz",
+          "size": 17394526
+        },
+        "linux-arm64": {
+          "url": "https://github.com/golang-migrate/migrate/releases/download/v4.19.1/migrate.linux-arm64.tar.gz",
+          "sha256": "2fea2455c0f3f07cc3f4b98471c951ad1a716059574b20b6416bd1e9058751c5",
+          "format": "tar.gz",
+          "size": 15767922
+        },
+        "windows-amd64": {
+          "url": "https://github.com/golang-migrate/migrate/releases/download/v4.19.1/migrate.windows-amd64.zip",
+          "sha256": "d2537dfd991787c1e458965c4f49098c5a72f943bfc9d975c573a9c245f7ba2e",
+          "format": "zip",
+          "size": 17894237,
+          "bins": [
+            {
+              "name": "migrate",
+              "path": "migrate.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/golang-migrate/migrate/releases/download/v4.19.1/migrate.windows-arm64.zip",
+          "sha256": "f626ae8027741a6f879ee00d72433dc17edc00bad91cbb8a7192c91cb1a4ca88",
+          "format": "zip",
+          "size": 15911902,
+          "bins": [
+            {
+              "name": "migrate",
+              "path": "migrate.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "name": "stripe",
+  "type": "tool",
+  "description": "Stripe CLI: forward webhooks to a local site, trigger test events, call the API",
+  "homepage": "https://docs.stripe.com/stripe-cli",
+  "bins": [
+    {
+      "name": "stripe",
+      "path": "stripe"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.57.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.57.0/stripe_1.57.0_mac-os_x86_64.tar.gz",
+          "sha256": "3cd32d79551b58f6b08aca2da7165298e0f87bb8723e1b3e8b2b443c9e96f6c1",
+          "format": "tar.gz",
+          "size": 12338605
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.57.0/stripe_1.57.0_mac-os_arm64.tar.gz",
+          "sha256": "6377e58641b13b87eb4b7679d7d5e53aed95c3ba655deb909ae92ce12372508d",
+          "format": "tar.gz",
+          "size": 11183862
+        },
+        "linux-amd64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.57.0/stripe_1.57.0_linux_x86_64.tar.gz",
+          "sha256": "6928521fa1cdffa49948c4aafc56283642b0d8b822ce75db1023686dc6a22458",
+          "format": "tar.gz",
+          "size": 11918303
+        },
+        "linux-arm64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.57.0/stripe_1.57.0_linux_arm64.tar.gz",
+          "sha256": "ca62c672585caed4e2c39252ccbc8b9b31b43533e21d946f305ccc33d6d7cffd",
+          "format": "tar.gz",
+          "size": 10770415
+        },
+        "windows-amd64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.57.0/stripe_1.57.0_windows_x86_64.zip",
+          "sha256": "53b6dec33c71fad6c7e436b82c0e4b44d74d4b520897f608ca13b7357049a905",
+          "format": "zip",
+          "size": 12095152,
+          "bins": [
+            {
+              "name": "stripe",
+              "path": "stripe.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.56.4",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.4/stripe_1.56.4_mac-os_x86_64.tar.gz",
+          "sha256": "bef034e71e328084da587d62247e2afc29ca3dd3743e548018954f96077b7dd7",
+          "format": "tar.gz",
+          "size": 12311303
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.4/stripe_1.56.4_mac-os_arm64.tar.gz",
+          "sha256": "01aabb110cf1e3e547cf3f35e0c332a4a2e7df469775c3c52628adcae4bf5f2a",
+          "format": "tar.gz",
+          "size": 11158211
+        },
+        "linux-amd64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.4/stripe_1.56.4_linux_x86_64.tar.gz",
+          "sha256": "d0e3f0d3dcdd079cf5aa50358bac476da40d990b52b33bde7c714ee876abac2b",
+          "format": "tar.gz",
+          "size": 11890815
+        },
+        "linux-arm64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.4/stripe_1.56.4_linux_arm64.tar.gz",
+          "sha256": "a7966622ed19969ba999fbac08b9a510b5a52cb36e2a8a7c7bb97b23b7174a33",
+          "format": "tar.gz",
+          "size": 10750863
+        },
+        "windows-amd64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.4/stripe_1.56.4_windows_x86_64.zip",
+          "sha256": "e27545a08d4cbf89985f3e44131ec8d4a2fef949d946be8528189b7b512c8bb6",
+          "format": "zip",
+          "size": 12063988,
+          "bins": [
+            {
+              "name": "stripe",
+              "path": "stripe.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.56.3",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.3/stripe_1.56.3_mac-os_x86_64.tar.gz",
+          "sha256": "c51e7208ae4013943356020c134dae5cba7747c40f2bb7eba89620da91be663a",
+          "format": "tar.gz",
+          "size": 12310870
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.3/stripe_1.56.3_mac-os_arm64.tar.gz",
+          "sha256": "81b32eec64c2892858fa98a4989df6a63a0c101d24233b41220a5acbffb41388",
+          "format": "tar.gz",
+          "size": 11158582
+        },
+        "linux-amd64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.3/stripe_1.56.3_linux_x86_64.tar.gz",
+          "sha256": "ecb0dd0bcd62c66e57e8a6f5124ff0fad2400b1bb046566eadff5d6280369a42",
+          "format": "tar.gz",
+          "size": 11890759
+        },
+        "linux-arm64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.3/stripe_1.56.3_linux_arm64.tar.gz",
+          "sha256": "e036b4db27894812cb40c2f7b08d4df793c9cf8708da2bd313d7a4734002df57",
+          "format": "tar.gz",
+          "size": 10750251
+        },
+        "windows-amd64": {
+          "url": "https://github.com/stripe/stripe-cli/releases/download/v1.56.3/stripe_1.56.3_windows_x86_64.zip",
+          "sha256": "fc6827977da082ee6d51d3a886a77d69149591273d1e175fdef280701fc9d44c",
+          "format": "zip",
+          "size": 12063995,
+          "bins": [
+            {
+              "name": "stripe",
+              "path": "stripe.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "name": "dbmate",
+  "type": "tool",
+  "description": "dbmate, a lightweight, framework-agnostic database migration tool",
+  "homepage": "https://github.com/amacneil/dbmate",
+  "bins": [
+    {
+      "name": "dbmate",
+      "path": "dbmate"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.39.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.39.0/dbmate-macos-amd64",
+          "sha256": "9b77fd57e3f56334ceb1a20f672e842d496310cc8872dac9283bac9dd117eb20",
+          "format": "raw",
+          "size": 33739936
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.39.0/dbmate-macos-arm64",
+          "sha256": "5584c239ed66c978f0a40a6c0b87de53e5322beec722ddf9de8cd97325148c4e",
+          "format": "raw",
+          "size": 31639058
+        },
+        "linux-amd64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.39.0/dbmate-linux-amd64",
+          "sha256": "a11ed8783821c7b43bb00b5e9a25ff01114826576077c496907830d691ed7b5c",
+          "format": "raw",
+          "size": 34397080
+        },
+        "linux-arm64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.39.0/dbmate-linux-arm64",
+          "sha256": "288dab6e030e1269094fae9a0fd10a54e0b1271abe267ae09e700962fa4f60f3",
+          "format": "raw",
+          "size": 31830168
+        },
+        "windows-amd64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.39.0/dbmate-windows-amd64.exe",
+          "sha256": "749b5263f0abd2c7767413890f58c1712ab450558fd8c09a9f9f4affb958398a",
+          "format": "raw",
+          "size": 34376704,
+          "bins": [
+            {
+              "name": "dbmate",
+              "path": "dbmate.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2.38.2",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.38.2/dbmate-macos-amd64",
+          "sha256": "2d504d0150dd56d3af7ed9698547942d62f144df02fed39d8d65347145d546ee",
+          "format": "raw",
+          "size": 33744072
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.38.2/dbmate-macos-arm64",
+          "sha256": "3cbd137e01bd068e9f0183a2da951cedfae6dbad0387f45d56a626abf4bb237a",
+          "format": "raw",
+          "size": 31639090
+        },
+        "linux-amd64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.38.2/dbmate-linux-amd64",
+          "sha256": "4c6059e4e52558605d39e8c8075f3b15f96cac293043c0c71bb464d8950f235c",
+          "format": "raw",
+          "size": 34401176
+        },
+        "linux-arm64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.38.2/dbmate-linux-arm64",
+          "sha256": "5d70ac9a7d337daa79d3f9821cf8bab3fbcfc41b5167557d9e096b8a31a61743",
+          "format": "raw",
+          "size": 31830200
+        },
+        "windows-amd64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.38.2/dbmate-windows-amd64.exe",
+          "sha256": "d4caa0b63ab6a54a381eb2789f8bb438bab8c1a6f63b1a6572b5a6f324d234d6",
+          "format": "raw",
+          "size": 34378752,
+          "bins": [
+            {
+              "name": "dbmate",
+              "path": "dbmate.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2.38.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.38.1/dbmate-macos-amd64",
+          "sha256": "a3c57c21868a4f1a119655e17adfe0664168ea8d958c291eaa4b84c343beed25",
+          "format": "raw",
+          "size": 33715336
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.38.1/dbmate-macos-arm64",
+          "sha256": "3dd7928ee762351384c26e462534c5423e479ee546e5e9d4fe6adc97269b41e2",
+          "format": "raw",
+          "size": 31622530
+        },
+        "linux-amd64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.38.1/dbmate-linux-amd64",
+          "sha256": "3e2c62735e0e63f3e5e4de6a3fa5c8a29ac9a34dcb8631a08d9589ab943ad9bd",
+          "format": "raw",
+          "size": 34372280
+        },
+        "linux-arm64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.38.1/dbmate-linux-arm64",
+          "sha256": "bb7910069907621feb96e75d26676c55a3bf3514dad7d9c4ca69dfd8465c0543",
+          "format": "raw",
+          "size": 31829976
+        },
+        "windows-amd64": {
+          "url": "https://github.com/amacneil/dbmate/releases/download/v2.38.1/dbmate-windows-amd64.exe",
+          "sha256": "07767a6fede62c6b868d325d4f0722cc3bafe21762900b3cedff768cbd192628",
+          "format": "raw",
+          "size": 34352128,
+          "bins": [
+            {
+              "name": "dbmate",
+              "path": "dbmate.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

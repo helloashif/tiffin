@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "name": "pnpm",
+  "type": "tool",
+  "description": "pnpm, the fast, disk-efficient JavaScript package manager (standalone, no Node.js needed)",
+  "homepage": "https://pnpm.io",
+  "bins": [
+    {
+      "name": "pnpm",
+      "path": "pnpm"
+    }
+  ],
+  "versions": [
+    {
+      "version": "12.31.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-darwin-x64.tar.gz",
+          "sha256": "5d79d902e4c188b9ad5aec43287bb732681180c3c2a12ef962ca98d1a9d99698",
+          "format": "tar.gz",
+          "size": 29128644
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-darwin-arm64.tar.gz",
+          "sha256": "c8163d4856716a7bd40c0048901d6203e139da62bc113339182fdfdeed9270f9",
+          "format": "tar.gz",
+          "size": 26370770
+        },
+        "linux-amd64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-linux-x64.tar.gz",
+          "sha256": "d944b01e5fd762fef32b70e8ffcfbf52ff59d3c4d68f3c0b0122a4d24ca07c6a",
+          "format": "tar.gz",
+          "size": 29801803
+        },
+        "linux-arm64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-linux-arm64.tar.gz",
+          "sha256": "5bc2b54b4840527a9490445953c73c15613042f90a17a046aa80d01ea7677327",
+          "format": "tar.gz",
+          "size": 27217416
+        },
+        "windows-amd64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-win32-x64.zip",
+          "sha256": "2ea653d3624705a915eb0e3b142909c54fd0fd49ab0398e3e5fff78f464bff31",
+          "format": "zip",
+          "size": 27381207,
+          "bins": [
+            {
+              "name": "pnpm",
+              "path": "pnpm.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-win32-arm64.zip",
+          "sha256": "b21915725ef8df5018dc24d4ae4bac1763a170a18c8913d18805509a618cac85",
+          "format": "zip",
+          "size": 25828152,
+          "bins": [
+            {
+              "name": "pnpm",
+              "path": "pnpm.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "12.30.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-darwin-x64.tar.gz",
+          "sha256": "5b56f33892e5d6434375d93cab0b010333f169f4379605541867fcaafb79240c",
+          "format": "tar.gz",
+          "size": 28077176
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-darwin-arm64.tar.gz",
+          "sha256": "b122680cd2a0c6278567d03318348d4bc7236f59d51b4e875ee433386a6df747",
+          "format": "tar.gz",
+          "size": 25248015
+        },
+        "linux-amd64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-linux-x64.tar.gz",
+          "sha256": "49bb526fbc273538be733746d044ac016f20b12c74bf57dd35f5296c433ca2c2",
+          "format": "tar.gz",
+          "size": 28797556
+        },
+        "linux-arm64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-linux-arm64.tar.gz",
+          "sha256": "678a1e17b3c7e2c47222b6b0c64e461bac9aa5a392c093fe86842591a9c48322",
+          "format": "tar.gz",
+          "size": 26077201
+        },
+        "windows-amd64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-win32-x64.zip",
+          "sha256": "90e7697be80a6ccc0d34cdd5cf69594060979a920553e4e0f8459edb44cd05ac",
+          "format": "zip",
+          "size": 26600136,
+          "bins": [
+            {
+              "name": "pnpm",
+              "path": "pnpm.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.1/pnpm-win32-arm64.zip",
+          "sha256": "5f1a06936ed0afc555126fbb553d59f371b21ebe5056ff6d42f9035f69dbc17d",
+          "format": "zip",
+          "size": 24828014,
+          "bins": [
+            {
+              "name": "pnpm",
+              "path": "pnpm.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "12.30.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-darwin-x64.tar.gz",
+          "sha256": "84710c7023337d597cf0ee9940b78b527d40aee0f3c7e97433cf59f4ebb2005f",
+          "format": "tar.gz",
+          "size": 28072177
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-darwin-arm64.tar.gz",
+          "sha256": "d04353b41e238f9dc52aec55e45cb56514a556075ec3e91aeabeea3a433cf307",
+          "format": "tar.gz",
+          "size": 25243481
+        },
+        "linux-amd64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-linux-x64.tar.gz",
+          "sha256": "b94dadf5b03e734cf77340d2b30fdfeca787ecd3f98aa9841582d76c57d00cf5",
+          "format": "tar.gz",
+          "size": 28792018
+        },
+        "linux-arm64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-linux-arm64.tar.gz",
+          "sha256": "784b1ed36b8561f70ca2df62b944a32ff30cdeac92c75e57d85a9639833e0326",
+          "format": "tar.gz",
+          "size": 26070905
+        },
+        "windows-amd64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-win32-x64.zip",
+          "sha256": "86e8fa4f6cad734d57fa6604a12eba0289520ed48d08c25bdd46b3d52e3c3696",
+          "format": "zip",
+          "size": 26595239,
+          "bins": [
+            {
+              "name": "pnpm",
+              "path": "pnpm.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/pnpm/pnpm/releases/download/v12.30.0/pnpm-win32-arm64.zip",
+          "sha256": "74c0df8f2fed88a3bc7a875fedb521b9bfccfb6e28e986df1e12f114525db461",
+          "format": "zip",
+          "size": 24822688,
+          "bins": [
+            {
+              "name": "pnpm",
+              "path": "pnpm.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

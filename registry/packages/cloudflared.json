@@ -1,0 +1,340 @@
+{
+  "schema": 1,
+  "name": "cloudflared",
+  "type": "tool",
+  "description": "Cloudflare Tunnel client: tiffin share gives a site a public https URL",
+  "homepage": "https://github.com/cloudflare/cloudflared",
+  "bins": [
+    {
+      "name": "cloudflared",
+      "path": "cloudflared"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2026.12.2",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-darwin-amd64.tgz",
+          "sha256": "f64432dc7b116f78f70853900cc2bb2fd8bc2d9b38acd704b23dcdce2cacfa97",
+          "format": "tar.gz",
+          "size": 22082726,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-darwin-arm64.tgz",
+          "sha256": "9a01239dc2fbdb1af4b7ea7230db612069ae2e6a2ca4466ee70e18b04b7156e3",
+          "format": "tar.gz",
+          "size": 20120113,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "linux-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-amd64",
+          "sha256": "758796d8fdea3c095a6899865e50a7a80b99d12d63a6e0e881ac14dcb1da51c2",
+          "format": "raw",
+          "size": 40733367,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "linux-arm64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-linux-arm64",
+          "sha256": "4dcab96c353485a9b7f3919c2762f2875560553469460c821a696b6f16e2d947",
+          "format": "raw",
+          "size": 38129246,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "windows-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-windows-amd64.exe",
+          "sha256": "6957105acaf646bd45a85f651057bde93738a7124dc41d6324f8abfe530a7264",
+          "format": "raw",
+          "size": 56006800,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2026.12.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-darwin-amd64.tgz",
+          "sha256": "647e4c9fdad530636928e855c40a8d612c54d3901e3082382589a459204d30b4",
+          "format": "tar.gz",
+          "size": 22041494,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-darwin-arm64.tgz",
+          "sha256": "9d632cca1a44988dc173a7de348589e5b0bdb67d37903f0474dfb0d62215aebb",
+          "format": "tar.gz",
+          "size": 20085234,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "linux-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-linux-amd64",
+          "sha256": "0b11d07d65a43a66da5f9a883a8defe8aa5da0d69b4cfcf461601cd32cbf7657",
+          "format": "raw",
+          "size": 40695836,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "linux-arm64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-linux-arm64",
+          "sha256": "b577984c074b37547753266775915340caf31b43893d26f62093bec172b89ae9",
+          "format": "raw",
+          "size": 38052691,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "windows-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.1/cloudflared-windows-amd64.exe",
+          "sha256": "a2d069c637a199e208a83fc38247ae7cccd128d90d2335ed74f31224cb83db3b",
+          "format": "raw",
+          "size": 55949712,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2026.12.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-darwin-amd64.tgz",
+          "sha256": "09d1bf18ac1659e14d008e4111be2e312b0227173ace39f96219c8e1fa3bf5a7",
+          "format": "tar.gz",
+          "size": 21901409,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-darwin-arm64.tgz",
+          "sha256": "898c3fbb9660b56c1badc03e9cb978e9c503c206dc9ce611126da681de726d60",
+          "format": "tar.gz",
+          "size": 19979778,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "linux-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-linux-amd64",
+          "sha256": "55a73f40dfac9bee4a3bde83d8e8ff9364ba35816c4921adca949dc4fb9ba3ef",
+          "format": "raw",
+          "size": 40420102,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "linux-arm64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-linux-arm64",
+          "sha256": "113022beb797eb4bb1fa4a32f451aac7ea013dbfad1a55ee22b59c424bf2d373",
+          "format": "raw",
+          "size": 37846263,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "windows-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.12.0/cloudflared-windows-amd64.exe",
+          "sha256": "d0e5ea55d46d0d28e5b55029f5a960b08751594634eb75e43652aeeb0082bcba",
+          "format": "raw",
+          "size": 55584112,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2026.11.2",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-darwin-amd64.tgz",
+          "sha256": "6153d9ec629174882a3adbff2f7dc5a24b4f3bdd7ccc38eaa84fba26eb890311",
+          "format": "tar.gz",
+          "size": 21885875,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-darwin-arm64.tgz",
+          "sha256": "f6d58eeec91ad1ec5fd1f7e4a587303772929b2625be5d24068033851c36ff55",
+          "format": "tar.gz",
+          "size": 19889939,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "linux-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-linux-amd64",
+          "sha256": "56f13335143ec0e22772963290683a84a04114a35ec64cbc794a4d39ff9bb8cf",
+          "format": "raw",
+          "size": 40334417,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "linux-arm64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-linux-arm64",
+          "sha256": "04a7b7f08bce85d56b26ffe1fdbfbb21a074495a363d16f0783c40e25b5c5281",
+          "format": "raw",
+          "size": 37820665,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "windows-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.2/cloudflared-windows-amd64.exe",
+          "sha256": "555b46c85582461d189cac30d14ad05480d612613801be9f110b8ce08c5b2113",
+          "format": "raw",
+          "size": 55470800,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "2026.11.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.1/cloudflared-darwin-amd64.tgz",
+          "sha256": "5e0403b188dfee71fbd9b995e7dc9910d61b661c52371935ab6475d41185632f",
+          "format": "tar.gz",
+          "size": 21857340,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.1/cloudflared-darwin-arm64.tgz",
+          "sha256": "02fe4bcf08f2c09699cff30658228a739a0c47fb75f3653d1b8772a27ade4462",
+          "format": "tar.gz",
+          "size": 19898712,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "linux-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.1/cloudflared-linux-amd64",
+          "sha256": "97bb3b02d23a5980fc9c15a1a270e692da1923f103f920d5b16d4931d5ab55e7",
+          "format": "raw",
+          "size": 40346301,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "linux-arm64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.1/cloudflared-linux-arm64",
+          "sha256": "b155cec3e48e489cfb8e5c602769fb8c771083018d8881d68b4d18a791567c5a",
+          "format": "raw",
+          "size": 37818397,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared"
+            }
+          ]
+        },
+        "windows-amd64": {
+          "url": "https://github.com/cloudflare/cloudflared/releases/download/2026.11.1/cloudflared-windows-amd64.exe",
+          "sha256": "341deda3db5ec498a0482254d6c38c0b7cf01a30c37bb5dd95d2216d08955e35",
+          "format": "raw",
+          "size": 55483112,
+          "bins": [
+            {
+              "name": "cloudflared",
+              "path": "cloudflared.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
