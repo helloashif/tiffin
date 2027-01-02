@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "name": "gleam",
+  "type": "runtime",
+  "description": "Gleam, the type-safe functional language for Erlang and JavaScript",
+  "homepage": "https://gleam.run",
+  "bins": [
+    {
+      "name": "gleam",
+      "path": "gleam"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.20.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0/gleam-v1.20.0-x86_64-apple-darwin.tar.gz",
+          "sha256": "96ce9e98bb42b0c71b70baa2e380804ccd9fbf1bb7411c36445ffcbb589a4cd9",
+          "format": "tar.gz",
+          "size": 9911536
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0/gleam-v1.20.0-aarch64-apple-darwin.tar.gz",
+          "sha256": "2d61a3dcfadaebe6f8bf3c36e5d84b5adc2d8c1ced68a21c15050bdb75028202",
+          "format": "tar.gz",
+          "size": 9489061
+        },
+        "linux-amd64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0/gleam-v1.20.0-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "e956f644dc0417c96bd4c950e76923b688c095966c44fc1a32444a93e96bf786",
+          "format": "tar.gz",
+          "size": 10831997
+        },
+        "linux-arm64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0/gleam-v1.20.0-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "564aa24c78adfcb33199b6966c8d9fba7de4f99013ca08f56532acf96e394282",
+          "format": "tar.gz",
+          "size": 10436185
+        },
+        "windows-amd64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0/gleam-v1.20.0-x86_64-pc-windows-msvc.zip",
+          "sha256": "667b72d3ce1b326c04f503709dcbc840e7e3881c0b539c66a11a16886d6698eb",
+          "format": "zip",
+          "size": 8923249,
+          "bins": [
+            {
+              "name": "gleam",
+              "path": "gleam.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0/gleam-v1.20.0-aarch64-pc-windows-msvc.zip",
+          "sha256": "1eedd4346ed590ebd5ac1d576990d01e039ee68a1c6eb8a089c4f03464ce8996",
+          "format": "zip",
+          "size": 8473088,
+          "bins": [
+            {
+              "name": "gleam",
+              "path": "gleam.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.19.2",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.19.2/gleam-v1.19.2-x86_64-apple-darwin.tar.gz",
+          "sha256": "c578192530507b868c4a6c8cb7ad5d2ab0830890257f41036f17c82853f19d05",
+          "format": "tar.gz",
+          "size": 9702221
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.19.2/gleam-v1.19.2-aarch64-apple-darwin.tar.gz",
+          "sha256": "fa7c6113e162ab1d979f72e7dde3e907b87e4b30c518af178768e577d180324d",
+          "format": "tar.gz",
+          "size": 9234148
+        },
+        "linux-amd64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.19.2/gleam-v1.19.2-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "2ba2afb66ca9f6dcc01a4a6e9169b6942963bad6483bec9571ddc078cfe6f41f",
+          "format": "tar.gz",
+          "size": 10565692
+        },
+        "linux-arm64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.19.2/gleam-v1.19.2-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "d1d1a9d53f6b317c0563a4806873c8ccace54291ead023373728af379402d4f1",
+          "format": "tar.gz",
+          "size": 10126116
+        },
+        "windows-amd64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.19.2/gleam-v1.19.2-x86_64-pc-windows-msvc.zip",
+          "sha256": "21744a7fb040f64142c1b45b7a0149bf2c46b4aa46b435abd35848f9821ce729",
+          "format": "zip",
+          "size": 8697119,
+          "bins": [
+            {
+              "name": "gleam",
+              "path": "gleam.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.19.2/gleam-v1.19.2-aarch64-pc-windows-msvc.zip",
+          "sha256": "f9bb658ab191bb0f85e21045dcef36c2900ce83be50aef84dcf2a88c88cd5e32",
+          "format": "zip",
+          "size": 8135771,
+          "bins": [
+            {
+              "name": "gleam",
+              "path": "gleam.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.19.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.19.1/gleam-v1.19.1-x86_64-apple-darwin.tar.gz",
+          "sha256": "2335010e1e4849a0f23dfed08334c32b9f7e9ccab87310c94925de1b250bdfe7",
+          "format": "tar.gz",
+          "size": 9697505
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.19.1/gleam-v1.19.1-aarch64-apple-darwin.tar.gz",
+          "sha256": "31827214f9dd4dd60b7efb7be7bd42dd76ff70e646936773d2a4ea98a2fef3d1",
+          "format": "tar.gz",
+          "size": 9237277
+        },
+        "linux-amd64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.19.1/gleam-v1.19.1-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "221bff0758372aae76cfe440b7445f9f5c7ea67947297b1112115c798fd18385",
+          "format": "tar.gz",
+          "size": 10565119
+        },
+        "linux-arm64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.19.1/gleam-v1.19.1-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "b0eeed8c625471c2ab0fab7058b53979c47fa3bd84315b49b69481e26d583f7d",
+          "format": "tar.gz",
+          "size": 10123698
+        },
+        "windows-amd64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.19.1/gleam-v1.19.1-x86_64-pc-windows-msvc.zip",
+          "sha256": "b55d187912fe1e6938990343171f31318635dca52772679cbec438775e01df65",
+          "format": "zip",
+          "size": 8696105,
+          "bins": [
+            {
+              "name": "gleam",
+              "path": "gleam.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/gleam-lang/gleam/releases/download/v1.19.1/gleam-v1.19.1-aarch64-pc-windows-msvc.zip",
+          "sha256": "c86b0608f735e39b250ab0fec1cbf71edacabe0cdb61d31dc53c8324762c4c00",
+          "format": "zip",
+          "size": 8135481,
+          "bins": [
+            {
+              "name": "gleam",
+              "path": "gleam.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

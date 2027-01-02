@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "name": "dive",
+  "type": "tool",
+  "description": "dive, explore a container image layer by layer and find wasted space",
+  "homepage": "https://github.com/wagoodman/dive",
+  "bins": [
+    {
+      "name": "dive",
+      "path": "dive"
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.13.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_darwin_amd64.tar.gz",
+          "sha256": "04e4c1bac21be3aef99799cf0e470149a072ea4786be50718aa846cd13746523",
+          "format": "tar.gz",
+          "size": 4102132
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_darwin_arm64.tar.gz",
+          "sha256": "38b7fa95a13e7f4d0b3060c875fe7427c2a0613ecff674bb45156eb34bca0b09",
+          "format": "tar.gz",
+          "size": 3856461
+        },
+        "linux-amd64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_linux_amd64.tar.gz",
+          "sha256": "0970549eb4a306f8825a84145a2534153badb4d7dcf3febd1967c706367c3d0e",
+          "format": "tar.gz",
+          "size": 4026656
+        },
+        "linux-arm64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_linux_arm64.tar.gz",
+          "sha256": "2fcd2cf20f634ccdb41efac44048b204bfc867c115641f37a7420693ed480a18",
+          "format": "tar.gz",
+          "size": 3704417
+        },
+        "windows-amd64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_windows_amd64.zip",
+          "sha256": "3e764ff28c7b89f4da679deac80483249fbbae3a1d512c103d54609eec09086a",
+          "format": "zip",
+          "size": 4130206,
+          "bins": [
+            {
+              "name": "dive",
+              "path": "dive.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.1/dive_0.13.1_windows_arm64.zip",
+          "sha256": "de298f2edeffeac3e4c715eb516eab8075b50a7c8fce28194f730f2a384d4dc9",
+          "format": "zip",
+          "size": 3751743,
+          "bins": [
+            {
+              "name": "dive",
+              "path": "dive.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "0.13.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.0/dive_0.13.0_darwin_amd64.tar.gz",
+          "sha256": "83b6c2653521e3f6e9f4cbfa6678fd9974a66d455b76a1696c2ce8c2d4403718",
+          "format": "tar.gz",
+          "size": 4100791
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.0/dive_0.13.0_darwin_arm64.tar.gz",
+          "sha256": "b70b20f5dfc8e27b3bf403f5c78f726dcb1aae37f5da18a832d11cae2873609b",
+          "format": "tar.gz",
+          "size": 3855036
+        },
+        "linux-amd64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.0/dive_0.13.0_linux_amd64.tar.gz",
+          "sha256": "19ed7a1cfc567897a0a1e0e47ed4bdf803b053519b4d3bec50663182495db716",
+          "format": "tar.gz",
+          "size": 4026173
+        },
+        "linux-arm64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.0/dive_0.13.0_linux_arm64.tar.gz",
+          "sha256": "2fd82611e7b3064769b02fc8b9d38e896b98b93c95bec6a80b5d306fd1469e51",
+          "format": "tar.gz",
+          "size": 3703364
+        },
+        "windows-amd64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.0/dive_0.13.0_windows_amd64.zip",
+          "sha256": "acaeaff808b5afcaaa86d024a20b85e3dfc43944faa7e1046587ebc5a5b1b912",
+          "format": "zip",
+          "size": 4129824,
+          "bins": [
+            {
+              "name": "dive",
+              "path": "dive.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.13.0/dive_0.13.0_windows_arm64.zip",
+          "sha256": "4ad69a7e4a973611a0894698583519b726effb537dd0d0d53e7ebd626032514e",
+          "format": "zip",
+          "size": 3751264,
+          "bins": [
+            {
+              "name": "dive",
+              "path": "dive.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "0.12.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.12.0/dive_0.12.0_darwin_amd64.tar.gz",
+          "sha256": "2f7d0a7f970e09618b87f286c6ccae6a7423331372c6ced15760a5c9d6f27704",
+          "format": "tar.gz",
+          "size": 4194870
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.12.0/dive_0.12.0_darwin_arm64.tar.gz",
+          "sha256": "8ead7ce468f230ffce45b679dd1421945d6e4276654b0d90d389e357af2f4151",
+          "format": "tar.gz",
+          "size": 4008346
+        },
+        "linux-amd64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.12.0/dive_0.12.0_linux_amd64.tar.gz",
+          "sha256": "20a7966523a0905f950c4fbf26471734420d6788cfffcd4a8c4bc972fded3e96",
+          "format": "tar.gz",
+          "size": 4009516
+        },
+        "linux-arm64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.12.0/dive_0.12.0_linux_arm64.tar.gz",
+          "sha256": "a2a1470302cdfa367a48f80b67bbf11c0cd8039af9211e39515bd2bbbda58fea",
+          "format": "tar.gz",
+          "size": 3650315
+        },
+        "windows-amd64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.12.0/dive_0.12.0_windows_amd64.zip",
+          "sha256": "b60d750852543e5a4b38c42590e2036aa2a8026cdb14d835090399f5e1312192",
+          "format": "zip",
+          "size": 4079255,
+          "bins": [
+            {
+              "name": "dive",
+              "path": "dive.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/wagoodman/dive/releases/download/v0.12.0/dive_0.12.0_windows_arm64.zip",
+          "sha256": "fd066066f4be5cd0e51773fbe1721587ee2ad70d258932b05c1cf654d9bb57ad",
+          "format": "zip",
+          "size": 3708534,
+          "bins": [
+            {
+              "name": "dive",
+              "path": "dive.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

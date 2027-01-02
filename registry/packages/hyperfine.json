@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "name": "hyperfine",
+  "type": "tool",
+  "description": "hyperfine, the command-line benchmarking tool",
+  "homepage": "https://github.com/sharkdp/hyperfine",
+  "bins": [
+    {
+      "name": "hyperfine",
+      "path": "hyperfine"
+    }
+  ],
+  "versions": [
+    {
+      "version": "2.0.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine-v2.0.0-x86_64-apple-darwin.tar.gz",
+          "sha256": "8afe204926afefa406ad320cef0672b739e5f676c623fbd6d43d779bacd684e3",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 651858
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine-v2.0.0-aarch64-apple-darwin.tar.gz",
+          "sha256": "590b839cfea386b384ce0b42d16daf2910277cf30950656194bb3a5f20dea81e",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 609501
+        },
+        "linux-amd64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine-v2.0.0-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "38e59087bd65520930a13cf513d8a493b7043741e8ad62349a8a9929eb61bc5c",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 737116
+        },
+        "linux-arm64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine-v2.0.0-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "f0591c2cb8f66f2d2624d23979cf96dc99a67cb935f9925c82b9a4e3ffe5b2e1",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 679032
+        },
+        "windows-amd64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine-v2.0.0-x86_64-pc-windows-msvc.zip",
+          "sha256": "3dec51acee1060908e67948838d6bc0a7aacde0774acebfa4afb220dcf0bc078",
+          "format": "zip",
+          "strip": 1,
+          "size": 632670,
+          "bins": [
+            {
+              "name": "hyperfine",
+              "path": "hyperfine.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v2.0.0/hyperfine-v2.0.0-aarch64-pc-windows-msvc.zip",
+          "sha256": "c2d2568368d32d0f2a000e604e10cd9fa8d98e2d04cb78f2aa7ab1a8c11b8118",
+          "format": "zip",
+          "strip": 1,
+          "size": 587139,
+          "bins": [
+            {
+              "name": "hyperfine",
+              "path": "hyperfine.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.21.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v1.21.0/hyperfine-v1.21.0-x86_64-apple-darwin.tar.gz",
+          "sha256": "60ad42427f09647ea2f301186282c083d75a2f1c5d82e7b9d89f7524f1b9fd57",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 623157
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v1.21.0/hyperfine-v1.21.0-aarch64-apple-darwin.tar.gz",
+          "sha256": "4a6e8d9fad128557b31c471d81c60dd1576729c5ab2841998c457a3467ce4469",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 580870
+        },
+        "linux-amd64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v1.21.0/hyperfine-v1.21.0-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "2c64127c1a0fc3bc58e365060b4d8a09e4632082e4dea843b8e4afb6a7b09f36",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 705869
+        },
+        "linux-arm64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v1.21.0/hyperfine-v1.21.0-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "fa5247dfe4d076843dac7feacc7cc954df2961da352292bc4bb04132fec1fea2",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 648159
+        },
+        "windows-amd64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v1.21.0/hyperfine-v1.21.0-x86_64-pc-windows-msvc.zip",
+          "sha256": "c6b6d228a86250d355eba41d254585cbbe6ba5c1887e0a8df9ccda2e66836a3d",
+          "format": "zip",
+          "strip": 1,
+          "size": 594579,
+          "bins": [
+            {
+              "name": "hyperfine",
+              "path": "hyperfine.exe"
+            }
+          ]
+        },
+        "windows-arm64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v1.21.0/hyperfine-v1.21.0-aarch64-pc-windows-msvc.zip",
+          "sha256": "25a908651b7581cf079b889428f79af38e5a08bd62260a3d1c24ee5002674cf7",
+          "format": "zip",
+          "strip": 1,
+          "size": 551923,
+          "bins": [
+            {
+              "name": "hyperfine",
+              "path": "hyperfine.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.20.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v1.20.0/hyperfine-v1.20.0-x86_64-apple-darwin.tar.gz",
+          "sha256": "f58d0b90993fadfa122a351428c469ce24afef3865f027f0e6e86f0830d088f1",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 621721
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v1.20.0/hyperfine-v1.20.0-aarch64-apple-darwin.tar.gz",
+          "sha256": "8ee7067016620447c9d2d6234ec9a4680f958b7ad983549b56334668f63075b5",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 582508
+        },
+        "linux-amd64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v1.20.0/hyperfine-v1.20.0-x86_64-unknown-linux-musl.tar.gz",
+          "sha256": "3285ec7959285288137043dd81dce0dde056227018a8277532d9a364b4f03c2b",
+          "format": "tar.gz",
+          "strip": 1,
+          "size": 710161
+        },
+        "windows-amd64": {
+          "url": "https://github.com/sharkdp/hyperfine/releases/download/v1.20.0/hyperfine-v1.20.0-x86_64-pc-windows-msvc.zip",
+          "sha256": "2508c549b049b1d4342d08edc1cb42bfac169082b6e3069431b5bab9822dbb32",
+          "format": "zip",
+          "strip": 1,
+          "size": 589310,
+          "bins": [
+            {
+              "name": "hyperfine",
+              "path": "hyperfine.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

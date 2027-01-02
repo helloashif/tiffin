@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "name": "qdrant",
+  "type": "service",
+  "description": "Qdrant, high-performance vector database and similarity search engine",
+  "homepage": "https://qdrant.tech",
+  "bins": [
+    {
+      "name": "qdrant",
+      "path": "qdrant"
+    }
+  ],
+  "versions": [
+    {
+      "version": "1.21.0",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-x86_64-apple-darwin.tar.gz",
+          "sha256": "d76176e76870bcaac26305c618dcd5fa8949e88f0961c518127f75337be8dd46",
+          "format": "tar.gz",
+          "size": 34057266
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-aarch64-apple-darwin.tar.gz",
+          "sha256": "42fa18e85665494fa2df53581f7ef109a3a80b09ff3442e635ca7968cf1ee7b7",
+          "format": "tar.gz",
+          "size": 30626354
+        },
+        "linux-amd64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "77c84ab3fea38257456df2da6a3d5e0579d4d710310df3fbd2137ff671ec7438",
+          "format": "tar.gz",
+          "size": 36010553
+        },
+        "linux-arm64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "dbd156b5242d99c132e29bf51d23fa54e2aa6dc6cb8efdb3d203703a201a1556",
+          "format": "tar.gz",
+          "size": 33154785
+        },
+        "windows-amd64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.21.0/qdrant-x86_64-pc-windows-msvc.zip",
+          "sha256": "204f52da70a6dc6b2efb8e28566a622c5cc5dad8b869578543d6c03c3677446a",
+          "format": "zip",
+          "size": 32905601,
+          "bins": [
+            {
+              "name": "qdrant",
+              "path": "qdrant.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.20.4",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.20.4/qdrant-x86_64-apple-darwin.tar.gz",
+          "sha256": "aadf33e2cb28228196b7137d780a82d70171c509f9a28e9181da03aea8556be3",
+          "format": "tar.gz",
+          "size": 33547211
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.20.4/qdrant-aarch64-apple-darwin.tar.gz",
+          "sha256": "35dd9ce3b22d4f5b6404997032b7fae0fc20fcce522d81ecaafb9a084658bea8",
+          "format": "tar.gz",
+          "size": 29863971
+        },
+        "linux-amd64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.20.4/qdrant-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "aa6f30412cc7561d020f298f7de0bd2a704cae938783b00b6e89425fce996927",
+          "format": "tar.gz",
+          "size": 35421899
+        },
+        "linux-arm64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.20.4/qdrant-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "71d8fd04eba1f55410dd2a2445f68a52c65af2df50869c009d61d08c436d92ae",
+          "format": "tar.gz",
+          "size": 32276174
+        },
+        "windows-amd64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.20.4/qdrant-x86_64-pc-windows-msvc.zip",
+          "sha256": "ed34c8209086a91829e1315bb8771611ada1ea6ac92d5a3d81630dad3e33d0a0",
+          "format": "zip",
+          "size": 32521935,
+          "bins": [
+            {
+              "name": "qdrant",
+              "path": "qdrant.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "1.20.3",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-apple-darwin.tar.gz",
+          "sha256": "e8d1f84d8791e5e08b5920a1a968924dda3add6d3391ed84b22e905197faad73",
+          "format": "tar.gz",
+          "size": 33542560
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-aarch64-apple-darwin.tar.gz",
+          "sha256": "aa68b0cfeb32a042b12af06de72f30c550e3407c851156693b0edd64b9db9729",
+          "format": "tar.gz",
+          "size": 29865233
+        },
+        "linux-amd64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "9d81bf527fdb7e4c95b18f30f96237d70d5625719ec4d6511f1a45019a1bcea9",
+          "format": "tar.gz",
+          "size": 35425133
+        },
+        "linux-arm64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-aarch64-unknown-linux-musl.tar.gz",
+          "sha256": "d6e2c5b7f2bd4a35a9aca8ca810bb22cae4a1eee4038cb92b458cac346c4bf41",
+          "format": "tar.gz",
+          "size": 32292006
+        },
+        "windows-amd64": {
+          "url": "https://github.com/qdrant/qdrant/releases/download/v1.20.3/qdrant-x86_64-pc-windows-msvc.zip",
+          "sha256": "209ccb4f18e78d3b04f8b180658a6b9977261f4745a0f2bafc1425fe400c99b5",
+          "format": "zip",
+          "size": 32497528,
+          "bins": [
+            {
+              "name": "qdrant",
+              "path": "qdrant.exe"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "service": {
+    "port": 6333,
+    "data_dir": {
+      "per": "minor"
+    },
+    "run": {
+      "bin": "qdrant",
+      "env": {
+        "QDRANT__SERVICE__GRPC_PORT": "6334",
+        "QDRANT__SERVICE__HOST": "127.0.0.1",
+        "QDRANT__SERVICE__HTTP_PORT": "{{port}}",
+        "QDRANT__STORAGE__SNAPSHOTS_PATH": "{{data_dir}}/snapshots",
+        "QDRANT__STORAGE__STORAGE_PATH": "{{data_dir}}/storage",
+        "QDRANT__TELEMETRY_DISABLED": "true"
+      }
+    },
+    "health": {
+      "probe": "tcp",
+      "timeout": 60
+    },
+    "stop": {
+      "signal": "term",
+      "grace": 15,
+      "kill_safe": true
+    }
+  }
+}

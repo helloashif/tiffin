@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "name": "erlang",
+  "type": "runtime",
+  "description": "Erlang/OTP: erl, erlc and escript (RabbitMQ and Elixir run on it)",
+  "homepage": "https://www.erlang.org",
+  "line": "major",
+  "bins": [
+    {
+      "name": "erl",
+      "path": "bin/erl"
+    },
+    {
+      "name": "erlc",
+      "path": "bin/erlc"
+    },
+    {
+      "name": "escript",
+      "path": "bin/escript"
+    }
+  ],
+  "versions": [
+    {
+      "version": "29.2.1",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/erlef/otp_builds/releases/download/OTP-29.2.1/OTP-29.2.1-macos-amd64.tar.gz",
+          "sha256": "f81a3ccb6afe48dc595bc58943ad0a3160d7fd88dbe1a6f37fcd5fce5011cef2",
+          "format": "tar.gz",
+          "size": 65774620
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/erlef/otp_builds/releases/download/OTP-29.2.1/OTP-29.2.1-macos-arm64.tar.gz",
+          "sha256": "2b72de90a233f581f3abd9da0d2e3688b4adcbd43933a49cf6c129b8c7212c9e",
+          "format": "tar.gz",
+          "size": 73123402
+        },
+        "linux-amd64": {
+          "url": "https://builds.hex.pm/builds/otp/amd64/ubuntu-22.04/OTP-29.2.1.tar.gz",
+          "sha256": "b13ca3289953306d8e1969144502fa97e92c87c9d72b0d8401730206be7fcadb",
+          "format": "tar.gz",
+          "strip": 1,
+          "setup": {
+            "path": "Install",
+            "args": [
+              "-minimal",
+              "{dir}"
+            ]
+          }
+        },
+        "linux-arm64": {
+          "url": "https://builds.hex.pm/builds/otp/arm64/ubuntu-22.04/OTP-29.2.1.tar.gz",
+          "sha256": "49297eff8170789f7cfe803b897701cbf0b99de2d999ca743fde54c0a3ccb161",
+          "format": "tar.gz",
+          "strip": 1,
+          "setup": {
+            "path": "Install",
+            "args": [
+              "-minimal",
+              "{dir}"
+            ]
+          }
+        },
+        "windows-amd64": {
+          "url": "https://github.com/erlang/otp/releases/download/OTP-29.2.1/otp_win64_29.2.1.zip",
+          "sha256": "de29ffc872567d271d1ef94a8d174dbfcd63e44700540e3130571ced09eabb8f",
+          "format": "zip",
+          "size": 187812355,
+          "bins": [
+            {
+              "name": "erl",
+              "path": "bin/erl.exe"
+            },
+            {
+              "name": "erlc",
+              "path": "bin/erlc.exe"
+            },
+            {
+              "name": "escript",
+              "path": "bin/escript.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "28.5.0.11",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/erlef/otp_builds/releases/download/OTP-28.5.0.11/OTP-28.5.0.11-macos-amd64.tar.gz",
+          "sha256": "66fd8e0a3d5f80e41a426a2af20c35db5d96436100259474d57e14bcd92122e1",
+          "format": "tar.gz",
+          "size": 64763600
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/erlef/otp_builds/releases/download/OTP-28.5.0.11/OTP-28.5.0.11-macos-arm64.tar.gz",
+          "sha256": "c731759fa210c5f973254ee0de40c71c606655e4bbde09ec4ef8f01878ff3866",
+          "format": "tar.gz",
+          "size": 71741062
+        },
+        "linux-amd64": {
+          "url": "https://builds.hex.pm/builds/otp/amd64/ubuntu-22.04/OTP-28.5.0.11.tar.gz",
+          "sha256": "52b4f164afb4b6d5e747259c3d9e133141e33ae81fd2c2ce3a8e3b9320023970",
+          "format": "tar.gz",
+          "strip": 1,
+          "setup": {
+            "path": "Install",
+            "args": [
+              "-minimal",
+              "{dir}"
+            ]
+          }
+        },
+        "linux-arm64": {
+          "url": "https://builds.hex.pm/builds/otp/arm64/ubuntu-22.04/OTP-28.5.0.11.tar.gz",
+          "sha256": "9f1218138cc54f936c81c81ca81971320f2da49d6c1816dc210a88f173e295a4",
+          "format": "tar.gz",
+          "strip": 1,
+          "setup": {
+            "path": "Install",
+            "args": [
+              "-minimal",
+              "{dir}"
+            ]
+          }
+        },
+        "windows-amd64": {
+          "url": "https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/otp_win64_28.5.0.11.zip",
+          "sha256": "ec976eb29b8a711d3a385cafd1f210a4678bb81beaba656e8e6b5ec3ae33e91c",
+          "format": "zip",
+          "size": 185512434,
+          "bins": [
+            {
+              "name": "erl",
+              "path": "bin/erl.exe"
+            },
+            {
+              "name": "erlc",
+              "path": "bin/erlc.exe"
+            },
+            {
+              "name": "escript",
+              "path": "bin/escript.exe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "version": "27.3.4.21",
+      "assets": {
+        "darwin-amd64": {
+          "url": "https://github.com/erlef/otp_builds/releases/download/OTP-27.3.4.21/OTP-27.3.4.21-macos-amd64.tar.gz",
+          "sha256": "62da33f7062d0b353529cb498577cf1d563bed81a797147c76cf49ad9be4ab15",
+          "format": "tar.gz",
+          "size": 62673188
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/erlef/otp_builds/releases/download/OTP-27.3.4.21/OTP-27.3.4.21-macos-arm64.tar.gz",
+          "sha256": "06e3c3df91b7663424014b17d0dc12ce8a2650f0fab57799d9a01be5a58281f2",
+          "format": "tar.gz",
+          "size": 69097629
+        },
+        "linux-amd64": {
+          "url": "https://builds.hex.pm/builds/otp/amd64/ubuntu-22.04/OTP-27.3.4.21.tar.gz",
+          "sha256": "f7832345b0d96a34c9ec4b353ce0975cf499869c36f4d63c2d069a499813abd7",
+          "format": "tar.gz",
+          "strip": 1,
+          "setup": {
+            "path": "Install",
+            "args": [
+              "-minimal",
+              "{dir}"
+            ]
+          }
+        },
+        "linux-arm64": {
+          "url": "https://builds.hex.pm/builds/otp/arm64/ubuntu-22.04/OTP-27.3.4.21.tar.gz",
+          "sha256": "f4057d0dfa13f006c390683c6243e70b6317ab462d4b2e7c0569fc65ee278ee5",
+          "format": "tar.gz",
+          "strip": 1,
+          "setup": {
+            "path": "Install",
+            "args": [
+              "-minimal",
+              "{dir}"
+            ]
+          }
+        },
+        "windows-amd64": {
+          "url": "https://github.com/erlang/otp/releases/download/OTP-27.3.4.21/otp_win64_27.3.4.21.zip",
+          "sha256": "2859708c815e52ef8365da50925a97861286d6de0849c243b50f36e2cd85bd93",
+          "format": "zip",
+          "size": 158060624,
+          "bins": [
+            {
+              "name": "erl",
+              "path": "bin/erl.exe"
+            },
+            {
+              "name": "erlc",
+              "path": "bin/erlc.exe"
+            },
+            {
+              "name": "escript",
+              "path": "bin/escript.exe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
